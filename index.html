@@ -8,7 +8,7 @@
     <title>OCEANO 14 | Vida na Água</title>
 
     <link rel="stylesheet" href="style.css">
-
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -63,12 +63,19 @@
                         Explore
                     </a>
                 </li>
+
                 <li>
                     <a href="#" onclick="mostrarPagina('conclusao')">
                         Conclusão
                     </a>
                 </li>
+
             </ul>
+
+            <!-- BOTÃO PARA ALTERNAR O MODO DE LEITURA -->
+            <button id="alternar-modo" type="button">
+                Modo infantil
+            </button>
 
         </nav>
 
@@ -76,22 +83,45 @@
 
     <main>
 
+        <!-- INÍCIO -->
         <section id="inicio" class="pagina">
 
-            <h1>ODS 14: VIDA NA ÁGUA</h1>
+            <h1>
+                <span data-modo="padrao">ODS 14: VIDA NA ÁGUA</span>
+                <span data-modo="infantil" hidden>
+                    Vamos descobrir por que os oceanos são tão importantes e como podemos ajudar a protegê-los!
+                </span>
+            </h1>
 
-            <h2>O futuro dos oceanos também depende de você.</h2>
+            <h2>
+                <span data-modo="padrao">
+                    O futuro dos oceanos também depende de você.
+                </span>
+                <span data-modo="infantil" hidden>
+                    O oceano precisa da nossa ajuda!
+                </span>
+            </h2>
 
             <p>
-                Conservar e utilizar de forma sustentável
-                os oceanos, mares e recursos marinhos é
-                essencial para o futuro do planeta.
+                <span data-modo="padrao">
+                    Conservar e utilizar de forma responsável os oceanos,
+                    mares e recursos marinhos é essencial para o futuro
+                    do planeta. Esses ambientes abrigam milhares de espécies
+                </span>
+                <span data-modo="infantil" hidden>
+                    Os oceanos são enormes e cheios de vida! Neles vivem peixes, tartarugas, golfinhos, baleias, corais e muitos outros seres. Eles também ajudam a manter o planeta em equilíbrio. Por isso, precisam de água limpa e de ambientes protegidos para continuar sendo o lar de tantas espécies.
+                </span>
             </p>
 
             <p>
-                Conheça os desafios que ameaçam a vida
-                marinha e descubra como pequenas atitudes
-                podem contribuir para a preservação dos oceanos.
+                <span data-modo="padrao">
+                    Conheça os desafios que ameaçam a vida marinha e descubra
+                    como nossas escolhas podem contribuir para a preservação
+                    dos oceanos.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Mas nem tudo está bem nos mares. O lixo, a pesca exagerada e outros problemas ameaçam os animais e seus ambientes. Ao longo do site, você vai conhecer esses desafios e descobrir como pequenas atitudes podem ajudar a mudar essa situação.
+                </span>
             </p>
 
             <button onclick="mostrarPagina('sobre')">
@@ -104,88 +134,133 @@
 
         </section>
 
+
+        <!-- SOBRE A ODS 14 -->
         <section id="sobre" class="pagina">
 
-    <h2>O que é a ODS 14?</h2>
+            <h2>
+                <span data-modo="padrao">O que é a ODS 14?</span>
+                <span data-modo="infantil" hidden>O que é a ODS 14?</span>
+            </h2>
 
-    <div id="sobre-conteudo">
+            <div id="sobre-conteudo">
 
-        <div id="sobre-texto">
+                <div id="sobre-texto">
 
-            <p>
-                A ODS 14 é um dos 17 Objetivos de
-                Desenvolvimento Sustentável estabelecidos
-                pela Organização das Nações Unidas (ONU),
-                em 2015, como parte da Agenda 2030.
-            </p>
+                    <p>
+                        <span data-modo="padrao">
+                            A ODS 14 é um dos 17 Objetivos de Desenvolvimento
+                            Sustentável estabelecidos pela Organização das
+                            Nações Unidas (ONU), em 2015, como parte da
+                            Agenda 2030. Ela apresenta metas para melhorar
+                            as condições de vida no planeta.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            A Organização das Nações Unidas, conhecida como ONU, criou 17 objetivos para ajudar a construir um mundo melhor até 2030. Um deles é a ODS 14, que tem uma missão muito importante: proteger os oceanos, os mares e todos os seres vivos que dependem deles.
+                        </span>
+                    </p>
 
-            <p>
-                Seu principal propósito é conservar e
-                utilizar de maneira sustentável os oceanos,
-                mares e recursos marinhos, reconhecendo
-                sua importância para o equilíbrio ambiental
-                e para a sobrevivência humana.
-            </p>
+                    <p>
+                        <span data-modo="padrao">
+                            Seu principal objetivo é conservar os oceanos,
+                            mares e recursos marinhos, além de incentivar
+                            seu uso responsável. Isso significa aproveitar
+                            o que esses ambientes oferecem sem prejudicar
+                            a natureza e as futuras gerações.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            A ODS 14 ensina que podemos aproveitar os recursos que vêm dos oceanos, mas precisamos fazer isso com cuidado. Não devemos retirar mais do que a natureza consegue repor nem destruir os lugares onde os animais vivem. Assim, as próximas gerações também poderão conhecer e aproveitar esses ambientes.
+                        </span>
+                    </p>
 
-            <h3>Por que ela é importante?</h3>
+                    <h3>
+                        <span data-modo="padrao">Por que ela é importante?</span>
+                        <span data-modo="infantil" hidden>Por que precisamos cuidar dos oceanos?</span>
+                    </h3>
 
-            <p>
-                Os ambientes marinhos contribuem para a
-                regulação do clima, abrigam uma enorme
-                biodiversidade e fornecem alimentos e
-                recursos para milhões de pessoas.
-            </p>
+                    <p>
+                        <span data-modo="padrao">
+                            Os oceanos ajudam a regular o clima, abrigam
+                            uma enorme variedade de seres vivos e fornecem
+                            alimentos e recursos para milhões de pessoas.
+                            Também têm um papel importante no equilíbrio
+                            ambiental do planeta.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Os oceanos são essenciais para a vida na Terra! Eles são o lar de milhares de espécies, ajudam a controlar a temperatura do planeta e participam da formação das chuvas. Além disso, muitas pessoas dependem do mar para conseguir alimentos e trabalhar.
+                        </span>
+                    </p>
 
-            <p>
-                Entretanto, a poluição, a exploração
-                excessiva dos recursos e a degradação
-                dos ecossistemas ameaçam esse equilíbrio.
-            </p>
+                    <p>
+                        <span data-modo="padrao">
+                            Apesar de sua importância, a poluição, a pesca
+                            excessiva e a destruição de ambientes naturais
+                            ameaçam a vida marinha. Proteger esses lugares
+                            é essencial para manter a natureza em equilíbrio.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Mesmo sendo tão importantes, os oceanos enfrentam muitos problemas. O lixo pode contaminar a água, a pesca exagerada pode diminuir a quantidade de peixes e a destruição de ambientes naturais deixa muitos animais sem abrigo. Cuidar dos mares é uma forma de proteger toda a natureza.
+                        </span>
+                    </p>
 
-        </div>
+                </div>
 
-        <img src="./coraissobre.jpg"
-             alt="Recifes de corais no oceano">
+                <img src="./imagens/coraissobre.jpg" alt="Recifes de corais no oceano">
 
-    </div>
+            </div>
 
-    <div class="fontes">
+            <div class="fontes">
 
-        <h3>Saiba mais sobre a ODS 14</h3>
+                <h3>Saiba mais sobre a ODS 14</h3>
 
-        <p>
-            Consulte as fontes oficiais para conhecer melhor
-            os Objetivos de Desenvolvimento Sustentável.
-        </p>
+                <p>
+                    <span data-modo="padrao">
+                        Consulte as fontes oficiais para conhecer melhor
+                        os Objetivos de Desenvolvimento Sustentável.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Quer descobrir mais sobre os objetivos da ONU? Você pode visitar os sites abaixo e conhecer outras informações sobre a proteção dos oceanos e a construção de um mundo melhor.
+                    </span>
+                </p>
 
-        <ul>
-            <li>
-                <a href="https://sdgs.un.org/goals/goal14" target="_blank">
-                    ODS 14 – Vida na Água (ONU)
-                </a>
-            </li>
+                <ul>
 
-            <li>
-                <a href="https://sdgs.un.org/goals" target="_blank">
-                    Os 17 Objetivos de Desenvolvimento Sustentável
-                </a>
-            </li>
-        </ul>
+                    <li>
+                        <a href="https://sdgs.un.org/goals/goal14"
+                           target="_blank" rel="noopener noreferrer">
+                            ODS 14 – Vida na Água (ONU)
+                        </a>
+                    </li>
 
-    </div>
+                    <li>
+                        <a href="https://sdgs.un.org/goals"
+                           target="_blank" rel="noopener noreferrer">
+                            Os 17 Objetivos de Desenvolvimento Sustentável
+                        </a>
+                    </li>
 
-</section>
+                </ul>
+
+            </div>
+
+        </section>
 
 
+        <!-- METAS DA ONU -->
         <section id="metas" class="pagina">
 
             <h2>As metas da ODS 14</h2>
 
             <p>
-                A ONU estabeleceu metas específicas para
-                orientar os países na conservação dos
-                oceanos e no uso sustentável dos recursos
-                marinhos.
+                <span data-modo="padrao">
+                    A ONU estabeleceu metas específicas para orientar
+                    os países na conservação dos oceanos. Elas envolvem
+                    a redução da poluição, a proteção dos ambientes
+                    marinhos e o uso responsável dos recursos naturais.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Para proteger os oceanos, a ONU criou várias metas. Cada uma delas representa um objetivo que os países precisam alcançar, como diminuir a poluição, proteger os lugares onde os animais vivem e evitar a pesca exagerada. Todas trabalham juntas para deixar os mares mais saudáveis.
+                </span>
             </p>
 
             <div class="metas-container">
@@ -195,9 +270,15 @@
                     <h3>14.1 - Poluição marinha</h3>
 
                     <p>
-                        Prevenir e reduzir a poluição marinha,
-                        especialmente aquela causada por
-                        atividades terrestres e resíduos.
+                        <span data-modo="padrao">
+                            Prevenir e reduzir a poluição dos mares,
+                            principalmente aquela causada pelo lixo,
+                            pelo esgoto e por outros resíduos que
+                            chegam à água.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Impedir que lixo, esgoto e outras sujeiras cheguem aos oceanos. Quando esses resíduos vão parar na água, podem prejudicar os animais e deixar o ambiente poluído. Por isso, o descarte correto do lixo é tão importante.
+                        </span>
                     </p>
 
                 </article>
@@ -208,9 +289,15 @@
                     <h3>14.2 - Ecossistemas marinhos</h3>
 
                     <p>
-                        Proteger e restaurar os ecossistemas
-                        marinhos e costeiros, fortalecendo
-                        sua capacidade de recuperação.
+                        <span data-modo="padrao">
+                            Proteger e recuperar ambientes marinhos
+                            e costeiros, como manguezais, recifes
+                            de corais e outros lugares importantes
+                            para a vida marinha.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Proteger e recuperar lugares onde muitos animais vivem, como manguezais e recifes de corais. Esses ambientes oferecem alimento, abrigo e proteção para diferentes espécies. Quando são destruídos, muitos seres vivos perdem seu lar.
+                        </span>
                     </p>
 
                 </article>
@@ -221,9 +308,14 @@
                     <h3>14.3 - Acidificação dos oceanos</h3>
 
                     <p>
-                        Reduzir os impactos da acidificação
-                        dos oceanos por meio da cooperação
-                        científica.
+                        <span data-modo="padrao">
+                            Reduzir os impactos das mudanças na composição
+                            da água do mar, que podem dificultar a formação
+                            de conchas e estruturas de alguns seres vivos.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Ajudar a diminuir as mudanças na composição da água do mar. Essas alterações podem dificultar a vida de alguns animais, como aqueles que precisam formar conchas ou estruturas parecidas com esqueletos para se proteger.
+                        </span>
                     </p>
 
                 </article>
@@ -234,9 +326,14 @@
                     <h3>14.4 - Pesca sustentável</h3>
 
                     <p>
-                        Combater a pesca excessiva, ilegal
-                        e não regulamentada, promovendo
-                        práticas sustentáveis.
+                        <span data-modo="padrao">
+                            Combater a pesca excessiva e ilegal,
+                            permitindo que as populações de peixes
+                            tenham tempo para se recuperar.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Evitar a pesca exagerada e ilegal. Quando muitos peixes são retirados do mar, eles podem não ter tempo para crescer e ter filhotes. Respeitar os limites da pesca ajuda a manter a vida marinha em equilíbrio.
+                        </span>
                     </p>
 
                 </article>
@@ -247,131 +344,200 @@
                     <h3>14.5 - Áreas marinhas protegidas</h3>
 
                     <p>
-                        Conservar áreas costeiras e marinhas,
-                        respeitando as evidências científicas
-                        e as leis internacionais.
+                        <span data-modo="padrao">
+                            Ampliar a conservação de áreas costeiras
+                            e marinhas, protegendo os ambientes naturais
+                            e as espécies que dependem deles.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Criar e cuidar de áreas protegidas no mar e na costa. Nesses lugares, a natureza recebe mais proteção e os animais e as plantas podem encontrar melhores condições para viver e se desenvolver.
+                        </span>
                     </p>
 
                 </article>
 
+
                 <article>
+
                     <h3>14.6 - Subsídios à pesca</h3>
 
                     <p>
-                        Eliminar subsídios que incentivam a pesca
-                        excessiva e ilegal, contribuindo para a
-                        preservação dos recursos marinhos.
+                        <span data-modo="padrao">
+                            Combater incentivos financeiros que favoreçam
+                            a pesca excessiva ou ilegal e prejudiquem
+                            a conservação dos recursos marinhos.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Evitar que ajudas em dinheiro incentivem a pesca exagerada ou feita de forma ilegal. A pesca precisa respeitar a natureza, para que não faltem peixes e outros animais nos oceanos.
+                        </span>
                     </p>
+
                 </article>
+
+            </div>
+
+        </section>
+        <!-- AMEAÇAS AOS OCEANOS -->
+        <section id="ameacas" class="pagina">
+
+            <h2>O que impede o avanço da ODS 14?</h2>
+
+            <p>
+                <span data-modo="padrao">
+                    Apesar dos esforços para proteger os oceanos,
+                    diversos problemas continuam ameaçando os ambientes
+                    marinhos. Conhecer essas ameaças é um passo importante
+                    para encontrar soluções.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Os oceanos enfrentam problemas que podem prejudicar os animais, as plantas e até as pessoas. Conhecer essas ameaças é o primeiro passo para entender o que precisa mudar e como podemos ajudar a proteger a vida marinha.
+                </span>
+            </p>
+
+            <div class="ameacas-container">
+
+                <article>
+
+                    <img src="./imagens/lixo.jpg" alt="Lixo no oceano">
+
+                    <h3>Poluição por plásticos</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            Sacolas, garrafas e embalagens podem chegar
+                            aos rios e oceanos. Com o tempo, alguns desses
+                            materiais se quebram em pedaços muito pequenos,
+                            que podem ser ingeridos pelos animais marinhos.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Uma sacola jogada na rua pode ser levada pela chuva até um rio e depois chegar ao oceano! No mar, sacolas, garrafas e outros plásticos podem ser confundidos com comida pelos animais. Alguns também se quebram em pedacinhos muito pequenos, chamados microplásticos, que podem ser ingeridos pelos seres marinhos.
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Relação com a meta 14.1.</strong>
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <img src="./imagens/pesca.jpg" alt="Pesca excessiva">
+
+                    <h3>Pesca excessiva</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            Quando muitos peixes são retirados do mar
+                            em pouco tempo, suas populações podem não
+                            conseguir se recuperar. Isso prejudica
+                            o equilíbrio da vida marinha e pode afetar
+                            a alimentação de outras espécies.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Imagine se muitos peixes fossem retirados do mar antes de conseguirem crescer e ter filhotes. Com o tempo, a quantidade de peixes poderia diminuir bastante. Isso também prejudica outros animais que dependem deles para se alimentar, como algumas aves e espécies marinhas.
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Relação com as metas 14.4 e 14.6.</strong>
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <img src="./imagens/aquecimento.jpg" alt="Aquecimento dos oceanos">
+
+                    <h3>Aquecimento dos oceanos</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            O aumento da temperatura da água altera
+                            as condições de vida nos oceanos. Um dos
+                            efeitos pode ser o branqueamento dos corais,
+                            que acontece quando eles perdem organismos
+                            que os ajudam a sobreviver.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            A temperatura da água está aumentando em várias regiões do planeta. Isso pode prejudicar os corais, que são importantes para muitos animais marinhos. Quando sofrem com o calor, eles podem perder sua cor e ficar enfraquecidos, colocando em risco os seres vivos que dependem desses ambientes.
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Relação com a meta 14.2.</strong>
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <img src="./imagens/acidificação.jpg" alt="Acidificação marinha">
+
+                    <h3>Acidificação marinha</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            Os oceanos absorvem parte do dióxido de carbono
+                            presente na atmosfera. Isso altera a composição
+                            da água e pode dificultar a formação de conchas
+                            e esqueletos de alguns organismos marinhos.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Os oceanos absorvem parte de um gás chamado dióxido de carbono, que existe no ar. Quando essa quantidade aumenta, a água do mar pode sofrer mudanças. Isso dificulta a formação das conchas de alguns animais e pode prejudicar seu desenvolvimento.
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Relação com a meta 14.3.</strong>
+                    </p>
+
+                </article>
+
             </div>
 
         </section>
 
-       
-<section id="ameacas" class="pagina">
 
-    <h2>O que impede o avanço da ODS 14?</h2>
-
-    <p>
-        Apesar dos compromissos internacionais,
-        diversos problemas continuam dificultando
-        a conservação dos ambientes marinhos.
-    </p>
-
-    <div class="ameacas-container">
-
-        <article>
-
-            <img src="./lixo.jpg" alt="Lixo no oceano">
-
-            <h3>Poluição por plásticos</h3>
-
-            <p>
-                O descarte inadequado de resíduos
-                pode atingir os oceanos, prejudicando
-                espécies e contaminando ecossistemas.
-            </p>
-
-            <p>
-                <strong>Relação com a meta 14.1.</strong>
-            </p>
-
-        </article>
-
-        <article>
-            <img src="./pesca.jpg" alt="Pesca excessiva">
-            <h3>Pesca excessiva</h3>
-
-            <p>
-                A retirada de organismos marinhos
-                em quantidades superiores à capacidade
-                de recuperação das populações ameaça
-                a biodiversidade.
-            </p>
-
-            <p>
-                <strong>Relação com as metas 14.4 e 14.6.</strong>
-            </p>
-
-        </article>
-
-        <article>
-            <img src="./aquecimento.jpg" alt="Aquecimento dos oceanos">
-            <h3>Aquecimento dos oceanos</h3>
-
-            <p>
-                O aumento da temperatura da água
-                provoca alterações nos ecossistemas
-                e pode causar o branqueamento dos corais.
-            </p>
-
-            <p>
-                <strong>Relação com a meta 14.2.</strong>
-            </p>
-
-        </article>
-
-        <article>
-            <img src="./acidificação.jpg" alt="Acidificação marinha">
-            <h3>Acidificação marinha</h3>
-
-            <p>
-                A absorção de dióxido de carbono
-                pela água do mar altera sua química,
-                dificultando a formação de estruturas
-                calcárias em alguns organismos.
-            </p>
-
-            <p>
-                <strong>Relação com a meta 14.3.</strong>
-            </p>
-
-        </article>
-
-    </div>
-
-</section>
-
-
+        <!-- SOLUÇÕES E CONSERVAÇÃO -->
         <section id="conservacao" class="pagina">
 
-            <h2>Transforme conhecimento em ação</h2>
+            <h2>
+                <span data-modo="padrao">Transforme conhecimento em ação</span>
+                <span data-modo="infantil" hidden>Você também pode ajudar!</span>
+            </h2>
 
             <p>
-                Pequenas mudanças de hábitos podem contribuir
-                para reduzir a poluição dos ambientes aquáticos.
-                Escolha as atitudes que deseja incorporar à sua
-                rotina e descubra como começar.
+                <span data-modo="padrao">
+                    Pequenas mudanças de hábitos podem contribuir
+                    para reduzir a poluição dos ambientes aquáticos.
+                    Escolha as atitudes que deseja incorporar à sua
+                    rotina e descubra como começar.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Todos podem ajudar a proteger os oceanos! Algumas atitudes parecem pequenas, mas fazem diferença quando muitas pessoas participam. Podemos começar em casa, na escola e nos lugares que frequentamos, cuidando da natureza e evitando a poluição.
+                </span>
             </p>
 
 
             <div class="plano-acao">
 
-                <h3>Meu plano pelo oceano</h3>
+                <h3>
+                    <span data-modo="padrao">Meu plano pelo oceano</span>
+                    <span data-modo="infantil" hidden>Meu compromisso com o oceano</span>
+                </h3>
 
                 <p>
-                    Quais atitudes você deseja adotar?
-                    Selecione uma ou mais opções:
+                    <span data-modo="padrao">
+                        Quais atitudes você deseja adotar?
+                        Selecione uma ou mais opções:
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        O que você pode fazer para ajudar os oceanos? Escolha as atitudes que pretende colocar em prática no seu dia a dia. Cada escolha é uma forma de demonstrar cuidado com a natureza!
+                    </span>
                 </p>
 
 
@@ -379,7 +545,12 @@
 
                     <input type="checkbox" name="acao" value="plastico">
 
-                    Reduzir o uso de plásticos descartáveis.
+                    <span data-modo="padrao">
+                        Reduzir o uso de plásticos descartáveis.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Usar menos copos, sacolas e embalagens descartáveis. Quando possível, escolher objetos que possam ser usados várias vezes.
+                    </span>
 
                 </label>
 
@@ -388,7 +559,12 @@
 
                     <input type="checkbox" name="acao" value="reciclagem">
 
-                    Separar corretamente os resíduos.
+                    <span data-modo="padrao">
+                        Separar corretamente os resíduos.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Separar o lixo que pode ser reciclado, como papel, plástico, vidro e metal. Assim, esses materiais podem ganhar uma nova utilidade.
+                    </span>
 
                 </label>
 
@@ -397,7 +573,12 @@
 
                     <input type="checkbox" name="acao" value="lixo">
 
-                    Evitar o descarte de lixo nas ruas.
+                    <span data-modo="padrao">
+                        Evitar o descarte de lixo nas ruas.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Jogar o lixo sempre no lugar certo. A chuva pode levar a sujeira das ruas para os rios e, depois, para os oceanos.
+                    </span>
 
                 </label>
 
@@ -406,7 +587,12 @@
 
                     <input type="checkbox" name="acao" value="agua">
 
-                    Evitar o desperdício de água.
+                    <span data-modo="padrao">
+                        Evitar o desperdício de água.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Fechar a torneira quando não estiver usando água e evitar desperdícios em casa. Cuidar da água também é cuidar do planeta.
+                    </span>
 
                 </label>
 
@@ -415,8 +601,13 @@
 
                     <input type="checkbox" name="acao" value="conscientizacao">
 
-                    Compartilhar informações sobre a
-                    preservação dos oceanos.
+                    <span data-modo="padrao">
+                        Compartilhar informações sobre a preservação
+                        dos oceanos.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Contar para amigos e familiares o que você aprendeu sobre os oceanos. Quando mais pessoas conhecem os problemas, mais pessoas podem ajudar.
+                    </span>
 
                 </label>
 
@@ -431,190 +622,386 @@
             </div>
 
 
-            <h3>Por que essas atitudes importam?</h3>
+            <h3>
+                <span data-modo="padrao">Por que essas atitudes importam?</span>
+                <span data-modo="infantil" hidden>Por que essas escolhas fazem diferença?</span>
+            </h3>
 
             <p>
-                O descarte inadequado de resíduos pode fazer
-                com que a poluição chegue aos rios e oceanos.
-                Por isso, mudanças nos hábitos de consumo e
-                descarte ajudam a enfrentar esse problema.
+                <span data-modo="padrao">
+                    O descarte inadequado de resíduos pode fazer
+                    com que a poluição chegue aos rios e oceanos.
+                    Por isso, mudanças nos hábitos de consumo e
+                    descarte ajudam a enfrentar esse problema.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Quando jogamos lixo nas ruas, a chuva pode levar esses resíduos até os bueiros e rios, que muitas vezes chegam ao mar. Por isso, colocar o lixo no lugar certo e evitar o desperdício são atitudes que ajudam a manter a água mais limpa.
+                </span>
             </p>
 
             <p>
-                Essa iniciativa está relacionada à meta 14.1
-                da ONU, que busca prevenir e reduzir a poluição
-                marinha.
+                <span data-modo="padrao">
+                    Essa iniciativa está relacionada à meta 14.1
+                    da ONU, que busca prevenir e reduzir a poluição
+                    marinha.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Essas atitudes ajudam a alcançar uma das metas da ODS 14: diminuir a poluição dos oceanos. Assim, podemos contribuir para proteger os animais e os ambientes onde eles vivem.
+                </span>
             </p>
 
 
-            
-<h3>Outras formas de contribuir</h3>
+            <h3>Outras formas de contribuir</h3>
 
-<div class="conservacao-container">
+            <div class="conservacao-container">
 
-    <article>
+                <article>
 
-        <img src="./educação.jpg" alt="Educação ambiental e conscientização">
+                    <img src="./imagens/educação.jpg" alt="Educação ambiental e conscientização">
 
-        <h3>Educação ambiental</h3>
+                    <h3>Educação ambiental</h3>
 
-        <p>
-            Incentivar o conhecimento sobre os
-            oceanos e conscientizar outras pessoas.
-        </p>
+                    <p>
+                        <span data-modo="padrao">
+                            Incentivar o conhecimento sobre os oceanos
+                            e compartilhar informações que ajudem
+                            outras pessoas a proteger a vida marinha.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Aprender sobre os oceanos ajuda a entender por que eles precisam de proteção. Quando compartilhamos o que sabemos com amigos, familiares e colegas, podemos incentivar mais pessoas a cuidar da natureza.
+                        </span>
+                    </p>
 
-    </article>
+                </article>
 
-    <article>
 
-        <img src="./consumo.jpg" alt="Consumo sustentável">
+                <article>
 
-        <h3>Consumo sustentável</h3>
+                    <img src="./imagens/consumo.jpg" alt="Consumo sustentável">
 
-        <p>
-            Evitar desperdícios e valorizar
-            produtos provenientes de práticas
-            responsáveis.
-        </p>
+                    <h3>Consumo sustentável</h3>
 
-    </article>
+                    <p>
+                        <span data-modo="padrao">
+                            Evitar desperdícios, reutilizar materiais
+                            sempre que possível e escolher produtos
+                            que causem menos impactos ao ambiente.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Antes de comprar ou jogar alguma coisa fora, pense se ela pode ser reutilizada. Reaproveitar objetos, evitar desperdícios e escolher produtos com menos embalagens são atitudes que ajudam a diminuir a quantidade de lixo.
+                        </span>
+                    </p>
 
-    <article>
+                </article>
 
-        <img src="./proteção.jpg" alt="Proteção dos ecossistemas marinhos">
 
-        <h3>Proteção ambiental</h3>
+                <article>
 
-        <p>
-            Apoiar iniciativas de conservação
-            e projetos de proteção dos
-            ecossistemas marinhos.
-        </p>
+                    <img src="./imagens/proteção.jpg" alt="Proteção dos ecossistemas marinhos">
 
-    </article>
+                    <h3>Proteção ambiental</h3>
 
-    <article>
+                    <p>
+                        <span data-modo="padrao">
+                            Apoiar iniciativas de conservação e projetos
+                            que protejam os ambientes naturais e as
+                            espécies que vivem neles.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Praias, rios, manguezais e recifes de corais são importantes para muitos seres vivos. Apoiar projetos que cuidam desses lugares ajuda a proteger os animais, as plantas e os ambientes naturais.
+                        </span>
+                    </p>
 
-        <img src="./pesquisa.jpg" alt="Pesquisa científica sobre os oceanos">
+                </article>
 
-        <h3>Pesquisa e tecnologia</h3>
 
-        <p>
-            Valorizar estudos científicos e
-            tecnologias voltadas à recuperação
-            dos ambientes aquáticos.
-        </p>
+                <article>
 
-    </article>
+                    <img src="./imagens/pesquisa.jpg" alt="Pesquisa científica sobre os oceanos">
 
-</div>
+                    <h3>Pesquisa e tecnologia</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            Valorizar pesquisas e tecnologias que
+                            ajudem a compreender os problemas
+                            dos oceanos e encontrar soluções.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Pesquisadores usam a ciência e a tecnologia para conhecer melhor os oceanos. Com câmeras, robôs e outros equipamentos, eles estudam os mares, descobrem problemas e procuram novas maneiras de proteger a vida marinha.
+                        </span>
+                    </p>
+
+                </article>
 
             </div>
+
         </section>
 
+               <!-- A ODS 14 NO BRASIL -->
         <section id="brasil" class="pagina">
 
             <h2>A ODS 14 no Brasil</h2>
 
-            <p>
-                O Brasil possui uma extensa zona costeira,
-                rica em biodiversidade e formada por
-                diferentes ecossistemas, como manguezais,
-                restingas e recifes de corais.
+            <p class="brasil-intro">
+                <span data-modo="padrao">
+                    O Brasil possui uma extensa zona costeira,
+                    rica em biodiversidade e formada por diferentes
+                    ambientes naturais, como manguezais, restingas
+                    e recifes de corais.
+                </span>
+                <span data-modo="infantil" hidden>
+                    O Brasil tem um litoral muito rico em natureza! Nele encontramos praias, manguezais, recifes de corais e muitos outros ambientes onde vivem animais e plantas. Esses lugares são importantes para a vida marinha e precisam ser protegidos.
+                </span>
             </p>
 
-            <p>
-                Apesar dessa riqueza natural, o país
-                enfrenta desafios relacionados à poluição,
-                à pesca irregular, à degradação de habitats
-                e à conservação dos recursos marinhos.
-            </p>
+            <div class="brasil-container">
 
-            <h3>O que precisa avançar?</h3>
+                <article>
 
-            <p>
-                É fundamental ampliar a proteção das
-                áreas marinhas, fortalecer a fiscalização
-                ambiental, incentivar a pesca sustentável
-                e investir em pesquisas científicas.
-            </p>
+                    <img src="./imagens/ecossistemas-brasil.jpg"
+                         alt="Ecossistemas marinhos brasileiros">
 
-            <h3>Por que o Brasil é importante?</h3>
+                    <h3>Riqueza natural</h3>
 
-            <p>
-                A conservação dos ambientes marinhos
-                brasileiros contribui não apenas para
-                a biodiversidade nacional, mas também
-                para o equilíbrio ambiental global.
-            </p>
+                    <p>
+                        <span data-modo="padrao">
+                            A costa brasileira reúne manguezais,
+                            restingas, recifes de corais e diversos
+                            ambientes que abrigam espécies marinhas
+                            e costeiras.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            No litoral brasileiro existem muitos lugares especiais onde vivem peixes, aves, tartarugas e outros animais. Os manguezais e os recifes de corais, por exemplo, oferecem alimento e abrigo para várias espécies.
+                        </span>
+                    </p>
 
-        </section>
+                </article>
 
-        <section id="explore" class="pagina">
 
-            <h2>Teste seus conhecimentos!</h2>
+                <article>
 
-            <p>
-                Você aprendeu sobre a ODS 14.
-                Agora, chegou a hora de descobrir
-                quanto sabe sobre a conservação dos oceanos.
-            </p>
+                    <img src="./imagens/desafios-brasil.jpg"
+                         alt="Impactos ambientais na costa brasileira">
 
-            <div class="quiz">
-                <h3>Desafio OCEANO 14</h3>
-                <p>
-                    Qual é o principal objetivo da ODS 14?</p>
+                    <h3>O que precisa avançar?</h3>
 
-                <button onclick="verificarResposta('a')">
-                    A - Incentivar o turismo marítimo.
-                </button>
+                    <p>
+                        <span data-modo="padrao">
+                            Apesar dessa riqueza natural, o país
+                            enfrenta desafios relacionados à poluição,
+                            à pesca irregular e à destruição de
+                            ambientes importantes para a vida marinha.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Mesmo com tanta beleza natural, o Brasil também enfrenta problemas. O lixo pode poluir as águas, a pesca exagerada pode diminuir a quantidade de peixes e a destruição de ambientes naturais prejudica os animais que vivem nesses lugares.
+                        </span>
+                    </p>
 
-                <button onclick="verificarResposta('b')">
-                    B - Conservar e utilizar sustentavelmente
-                    os oceanos.
-                </button>
+                    <p>
+                        <span data-modo="padrao">
+                            É importante ampliar a proteção das
+                            áreas marinhas, fortalecer a fiscalização,
+                            incentivar a pesca responsável e investir
+                            em pesquisas.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Para melhorar essa situação, precisamos proteger mais áreas naturais, combater a pesca ilegal e apoiar projetos que cuidam dos oceanos. Também é importante pesquisar e encontrar novas maneiras de conservar a vida marinha.
+                        </span>
+                    </p>
 
-                <button onclick="verificarResposta('c')">
-                    C - Ampliar a exploração dos recursos marinhos.
-                </button>
-                <p id="resultado"></p>
+                </article>
+
+
+                <article>
+
+                    <img src="./imagens/conservação.jpg"
+                         alt="Preservação da vida marinha no Brasil">
+
+                    <h3>Por que o Brasil é importante?</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            A conservação dos ambientes marinhos
+                            brasileiros ajuda a proteger muitas
+                            espécies e contribui para o equilíbrio
+                            ambiental do planeta.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            O Brasil possui muitos ambientes naturais que fazem parte da riqueza dos oceanos. Quando protegemos nossos mares, ajudamos a cuidar dos animais, das plantas e da natureza, contribuindo também para a saúde do planeta.
+                        </span>
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <img src="./imagens/acoes-brasil.jpg"
+                         alt="Área marinha protegida no Brasil">
+
+                    <h3>Ações e iniciativas</h3>
+
+                    <p>
+                        <span data-modo="padrao">
+                            O Brasil desenvolve iniciativas de proteção
+                            da vida marinha, criação de áreas protegidas
+                            e recuperação de ambientes costeiros.
+                            Essas ações ajudam a conservar os oceanos
+                            e avançar nos objetivos da ODS 14.
+                        </span>
+                        <span data-modo="infantil" hidden>
+                            Existem projetos no Brasil que ajudam a proteger os animais marinhos, cuidar das praias e recuperar lugares prejudicados pela poluição. Essas iniciativas mostram que, com organização e participação, podemos melhorar a situação dos nossos mares.
+                        </span>
+                    </p>
+
+                </article>
+
             </div>
 
         </section>
-        <section id="conclusao" class="pagina">
 
-            <h2>O futuro dos oceanos começa com nossas escolhas</h2>
+
+        <!-- EXPLORE / QUIZ -->
+        <section id="explore" class="pagina">
+
+            <h2>
+                <span data-modo="padrao">Teste seus conhecimentos!</span>
+                <span data-modo="infantil" hidden>Vamos brincar de aprender?</span>
+            </h2>
 
             <p>
-                A preservação dos oceanos é uma responsabilidade
-                compartilhada. Conhecer os desafios, mudar hábitos
-                e incentivar outras pessoas são passos importantes
-                para proteger a vida marinha.
+                <span data-modo="padrao">
+                    Você aprendeu sobre a ODS 14. Agora, chegou a hora
+                    de descobrir quanto sabe sobre a conservação
+                    dos oceanos.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Agora que você já conheceu alguns problemas dos oceanos e descobriu maneiras de ajudar, chegou a hora de testar o que aprendeu! Leia a pergunta com atenção e escolha a resposta que considera correta.
+                </span>
+            </p>
+
+            <div class="quiz">
+
+                <h3>Desafio OCEANO 14</h3>
+
+                <p>
+                    <span data-modo="padrao">
+                        Qual é o principal objetivo da ODS 14?
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        Qual é a missão principal da ODS 14?
+                    </span>
+                </p>
+
+                <button onclick="verificarResposta('a')">
+                    <span data-modo="padrao">
+                        A - Incentivar o turismo marítimo.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        A - Construir mais hotéis perto do mar.
+                    </span>
+                </button>
+
+                <button onclick="verificarResposta('b')">
+                    <span data-modo="padrao">
+                        B - Conservar e utilizar sustentavelmente
+                        os oceanos.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        B - Cuidar dos oceanos e dos animais marinhos, utilizando os recursos do mar com responsabilidade.
+                    </span>
+                </button>
+
+                <button onclick="verificarResposta('c')">
+                    <span data-modo="padrao">
+                        C - Ampliar a exploração dos recursos marinhos.
+                    </span>
+                    <span data-modo="infantil" hidden>
+                        C - Retirar cada vez mais recursos do mar, sem se preocupar com a natureza.
+                    </span>
+                </button>
+
+                <p id="resultado"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONCLUSÃO -->
+        <section id="conclusao" class="pagina">
+
+            <h2>
+                <span data-modo="padrao">
+                    O futuro dos oceanos começa com nossas escolhas
+                </span>
+                <span data-modo="infantil" hidden>
+                    O futuro do oceano também está nas suas mãos!
+                </span>
+            </h2>
+
+            <p>
+                <span data-modo="padrao">
+                    A preservação dos oceanos é uma responsabilidade
+                    compartilhada. Conhecer os desafios, mudar hábitos
+                    e incentivar outras pessoas são passos importantes
+                    para proteger a vida marinha.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Todos nós podemos ajudar a cuidar dos oceanos! Conhecer os problemas, evitar o desperdício e respeitar a natureza são algumas formas de fazer a nossa parte. Quando muitas pessoas participam, essas atitudes podem gerar mudanças importantes.
+                </span>
             </p>
 
             <p>
-                Cada atitude conta. Faça parte dessa transformação
-                e contribua para um oceano mais saudável.
+                <span data-modo="padrao">
+                    Cada atitude conta. Faça parte dessa transformação
+                    e contribua para um oceano mais saudável.
+                </span>
+                <span data-modo="infantil" hidden>
+                    Lembre-se: até uma pequena atitude pode fazer diferença. Não precisamos fazer tudo sozinhos, mas cada pessoa pode contribuir. Vamos cuidar dos oceanos para que eles continuem cheios de vida!
+                </span>
             </p>
 
             <button onclick="mostrarPagina('conservacao')">
-                QUERO FAZER MINHA PARTE
+                <span data-modo="padrao">
+                    QUERO FAZER MINHA PARTE
+                </span>
+                <span data-modo="infantil" hidden>
+                    QUERO AJUDAR!
+                </span>
             </button>
 
         </section>
+
     </main>
+
+
+    <!-- RODAPÉ -->
     <footer>
 
         <p>
-            OCEANO 14 | Um projeto de conscientização
-            sobre a ODS 14 - Vida na Água.
+            <span data-modo="padrao">
+                OCEANO 14 | Um projeto de conscientização
+                sobre a ODS 14 - Vida na Água.
+            </span>
+            <span data-modo="infantil" hidden>
+                OCEANO 14 | Aprender, cuidar e proteger a vida na água!
+            </span>
         </p>
 
         <p>
-            Inspirado nos Objetivos de Desenvolvimento
-            Sustentável da Organização das Nações Unidas.
+            <span data-modo="padrao">
+                Inspirado nos Objetivos de Desenvolvimento
+                Sustentável da Organização das Nações Unidas.
+            </span>
+            <span data-modo="infantil" hidden>
+                Inspirado nos objetivos da ONU para construir um mundo melhor, onde a natureza e todos os seres vivos sejam respeitados.
+            </span>
         </p>
+
     </footer>
+
 </body>
 
 </html>
