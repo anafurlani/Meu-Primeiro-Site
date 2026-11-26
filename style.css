@@ -1,3 +1,4 @@
+
 /* ==========================================================
    OCEANO 14 | VIDA NA ÁGUA
    Folha de estilos revisada e responsiva
@@ -45,7 +46,8 @@ img {
 p {
     color: var(--texto-suave);
     font-size: 16px;
-    line-height: 1.8;
+    line-height: 1.85;
+    letter-spacing: 0.15px;
     margin-bottom: 18px;
 }
 
@@ -59,14 +61,20 @@ h1, h2, h3, strong {
 
 h2 {
     color: var(--destaque);
-    font-size: clamp(26px, 3vw, 34px);
-    margin-bottom: 22px;
+    font-size: clamp(28px, 3.2vw, 36px);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin-bottom: 26px;
 }
 
 h3 {
     color: var(--destaque);
-    font-size: 20px;
-    margin-bottom: 12px;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    line-height: 1.3;
+    margin-bottom: 14px;
 }
 
 a {
@@ -136,7 +144,7 @@ nav a:focus-visible {
 main {
     width: min(92%, var(--largura));
     margin: 0 auto;
-    padding: 28px 0 50px;
+    padding: 0 0 50px;
 }
 
 .pagina {
@@ -169,8 +177,8 @@ main {
     text-align: center;
     background-image:
         linear-gradient(90deg, rgba(6, 27, 44, 0.91), rgba(6, 27, 44, 0.68) 55%, rgba(6, 27, 44, 0.36)),
-       url("./imagens/tartarugainicio.png");
-    background-size: cover;
+        url("./imagens/tartarugainicio.png");
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
     border-top: 1px solid rgba(56, 214, 208, 0.12);
@@ -600,7 +608,6 @@ footer p {
 
     main {
         width: 94%;
-        padding-top: 12px;
     }
 
     .pagina {
@@ -743,58 +750,126 @@ footer p {
 
 
 
-/* ==========================================================
-   CONTROLE DOS MODOS DE LEITURA
-   ========================================================== */
-
-/* Esconde somente os textos que não estão ativos */
-[data-modo][hidden] {
-    display: none !important;
-}
-
-/* Botão de alternância */
-#alternar-modo {
-    flex-shrink: 0;
-    min-height: 40px;
-    padding: 10px 17px;
-    border: 1px solid var(--destaque);
-    border-radius: 25px;
-    background: transparent;
-    color: var(--destaque);
-    font-size: 13px;
-    font-weight: 700;
-    white-space: nowrap;
-}
-
-#alternar-modo:hover {
-    background: var(--destaque);
-    color: #052333;
-}
 
 /* ==========================================================
    MODO INFANTIL
-   As alterações abaixo só funcionam com o modo ativado.
-   O modo padrão permanece com o CSS original.
+   Todas as alterações visuais desta seção afetam apenas
+   o modo infantil. O modo padrão permanece preservado.
    ========================================================== */
 
-/* IMAGEM DE INÍCIO DO MODO INFANTIL */
+/* PALETA DE CORES */
+
+
+body.modo-infantil {
+    --fundo: #EAF8E8;
+    --cabecalho: #168C83;
+    --card: #FFFFFF;
+    --card-claro: #DDF3E8;
+    --borda: #A8DCCB;
+    --destaque: #FFB84D;
+    --texto: #17483F;
+    --texto-suave: #456B60;
+    --raio: 20px;
+}
+
+
+/* TÍTULOS */
+
+body.modo-infantil h1,
+body.modo-infantil h2,
+body.modo-infantil h3 {
+    color: #087e9b;
+    font-weight: 800;
+}
+
+body.modo-infantil h2 {
+    font-size: 30px;
+}
+
+body.modo-infantil h3 {
+    font-size: 21px;
+}
+
+/* PARÁGRAFOS */
+
+body.modo-infantil p {
+    color: var(--texto-suave);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+
+body.modo-infantil header {
+    background: var(--cabecalho);
+}
+
+body.modo-infantil header a {
+    color: #ffffff;
+}
+
+/* INÍCIO */
+
+
+/* INÍCIO INFANTIL */
 body.modo-infantil #inicio {
+    min-height: 560px;
+    height: auto;
+    padding: 55px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+
     background-image:
         linear-gradient(
-            rgba(5, 35, 55, 0.25),
-            rgba(5, 35, 55, 0.45)
+            90deg,
+            rgba(3, 43, 65, 0.88) 0%,
+            rgba(3, 43, 65, 0.65) 48%,
+            rgba(3, 43, 65, 0.12) 100%
         ),
-        url("./imagens/parteinfantilinicio.jpg");
+        url("./imagens/tartarugainfantil.png");
 
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
 }
 
-body.modo-infantil p {
-    font-size: 17px;
-    line-height: 1.85;
+body.modo-infantil #inicio h1 {
+    max-width: 600px;
+    margin-bottom: 15px;
+    font-size: clamp(24px, 4vw, 35px);
+    line-height: 1.15;
+    text-align: left;
 }
+
+body.modo-infantil #inicio h2 {
+    max-width: 550px;
+    margin-bottom: 18px;
+    font-size: clamp(21px, 2.7vw, 29px);
+    text-align: left;
+}
+
+body.modo-infantil #inicio p {
+    max-width: 540px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+body.modo-infantil #inicio button {
+    margin: 8px 8px 0 0;
+}
+body.modo-infantil #inicio h1,
+body.modo-infantil #inicio h2,
+body.modo-infantil #inicio p {
+    position: relative;
+    top: -25px;
+}
+
+
+/* CARTÕES */
 
 body.modo-infantil .metas-container article,
 body.modo-infantil .ameacas-container article,
@@ -802,21 +877,354 @@ body.modo-infantil .conservacao-container article,
 body.modo-infantil .brasil-container article,
 body.modo-infantil .quiz,
 body.modo-infantil .plano-acao {
+    background: #ffffff;
+    color: var(--texto);
+    border: 2px solid var(--borda);
     border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(8, 126, 155, 0.10);
 }
 
-body.modo-infantil button {
-    border-radius: 20px;
+/* TEXTOS DOS CARTÕES */
+
+body.modo-infantil .metas-container p,
+body.modo-infantil .ameacas-container p,
+body.modo-infantil .conservacao-container p,
+body.modo-infantil .brasil-container p,
+body.modo-infantil .quiz p {
+    color: var(--texto-suave);
 }
+
+/* IMAGENS DOS CARTÕES */
+
+body.modo-infantil .ameacas-container article img,
+body.modo-infantil .conservacao-container article img,
+body.modo-infantil .brasil-container article img,
+body.modo-infantil #sobre-conteudo > img {
+    border-radius: 16px;
+}
+
+/* FONTES E INFORMAÇÕES */
+
+body.modo-infantil #sobre .fontes {
+    background: #ffffff;
+    border: 2px solid var(--borda);
+    border-radius: 16px;
+    color: var(--texto);
+}
+
+/* PLANO DE AÇÃO */
+
+body.modo-infantil .plano-acao label {
+    background: #e5f6f9;
+    color: var(--texto);
+    border-radius: 14px;
+    font-size: 15px;
+    padding: 12px;
+}
+
+/* BOTÕES */
+
+body.modo-infantil button {
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+body.modo-infantil .quiz button {
+    background: #dff4f8;
+    color: #153b4a;
+    border: 1px solid #a9dce5;
+    border-radius: 14px;
+}
+
+body.modo-infantil .quiz button:hover {
+    background: #c7edf3;
+}
+
+/* CONCLUSÃO */
+
+body.modo-infantil #conclusao {
+    background: linear-gradient(145deg, #dff4f8, #ffffff);
+    color: var(--texto);
+}
+
+body.modo-infantil #conclusao p {
+    color: var(--texto-suave);
+}
+
+/* RODAPÉ */
+
+body.modo-infantil footer {
+    background: #087e9b;
+}
+
+body.modo-infantil footer p,
+body.modo-infantil footer a {
+    color: #ffffff;
+}
+
+/* BOTÃO DE ALTERNAR MODO EM TELAS MENORES */
 
 @media (max-width: 980px) {
     #alternar-modo {
-        margin-top: 5px;
+        font-size: 13px;
     }
 }
 
+/* CELULARES */
+
 @media (max-width: 700px) {
-    body.modo-infantil p {
-        font-size: 16px;
+
+    #alternar-modo {
+        font-size: 12px;
+        padding: 8px 12px;
     }
+
+    body.modo-infantil p {
+        font-size: 15px;
+    }
+
+    body.modo-infantil #inicio {
+        min-height: 0;
+        padding: 30px 6%;
+        background-position: 58% center;
+    }
+
+    body.modo-infantil #inicio h1 {
+        font-size: 32px;
+    }
+
+    body.modo-infantil #inicio h2 {
+        font-size: 23px;
+    }
+
+    body.modo-infantil #inicio p {
+        font-size: 15px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 420px) {
+
+    body.modo-infantil #inicio {
+        padding: 26px 6%;
+    }
+}
+
+/* =========================================
+   MODO INFANTIL — OCEANO MAIS VIVO
+   Não altera o #inicio.
+   ========================================= */
+
+/* Fundo das páginas */
+
+body.modo-infantil #sobre,
+body.modo-infantil #metas,
+body.modo-infantil #ameacas,
+body.modo-infantil #conservacao,
+body.modo-infantil #brasil,
+body.modo-infantil #explore {
+    background:
+        radial-gradient(circle at 5% 10%, #d5f6f3 0, transparent 25%),
+        radial-gradient(circle at 95% 85%, #fff0d2 0, transparent 25%),
+        #eafaff;
+}
+
+/* Títulos principais */
+
+body.modo-infantil #sobre > h2,
+body.modo-infantil #metas > h2,
+body.modo-infantil #ameacas > h2,
+body.modo-infantil #conservacao > h2,
+body.modo-infantil #brasil > h2,
+body.modo-infantil #explore > h2 {
+    color: #087e9b;
+    text-shadow: 2px 3px 0 #b8edf0;
+}
+
+/* Cartões */
+
+body.modo-infantil .metas-container article,
+body.modo-infantil .ameacas-container article,
+body.modo-infantil .conservacao-container article,
+body.modo-infantil .brasil-container article {
+    border: 2px solid transparent;
+    border-radius: 24px;
+    box-shadow: 0 7px 18px rgba(24, 104, 130, 0.13);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Paleta variada das metas */
+
+body.modo-infantil .metas-container article:nth-child(4n+1) {
+    background: #dff5ff;
+    border-color: #64c8e5;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+2) {
+    background: #e3f8e9;
+    border-color: #7ed49a;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+3) {
+    background: #fff1d6;
+    border-color: #f3c76c;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n) {
+    background: #f1e8ff;
+    border-color: #bda0ed;
+}
+
+/* Ameaças */
+
+body.modo-infantil .ameacas-container article:nth-child(1) {
+    background: #ffe8e5;
+    border-color: #ff998e;
+}
+
+body.modo-infantil .ameacas-container article:nth-child(2) {
+    background: #fff1d6;
+    border-color: #f3c76c;
+}
+
+body.modo-infantil .ameacas-container article:nth-child(3) {
+    background: #dff3ff;
+    border-color: #72c6e8;
+}
+
+body.modo-infantil .ameacas-container article:nth-child(4) {
+    background: #eee5ff;
+    border-color: #b69ae8;
+}
+
+/* Soluções */
+
+body.modo-infantil .conservacao-container article:nth-child(1) {
+    background: #e0f8e9;
+    border-color: #7ed49a;
+}
+
+body.modo-infantil .conservacao-container article:nth-child(2) {
+    background: #fff0d4;
+    border-color: #f1c66d;
+}
+
+body.modo-infantil .conservacao-container article:nth-child(3) {
+    background: #dff7f7;
+    border-color: #72d0cc;
+}
+
+body.modo-infantil .conservacao-container article:nth-child(4) {
+    background: #eee7ff;
+    border-color: #b69ae8;
+}
+
+/* Brasil */
+
+body.modo-infantil .brasil-container article:nth-child(1) {
+    background: #e0f8e9;
+    border-color: #7ed49a;
+}
+
+body.modo-infantil .brasil-container article:nth-child(2) {
+    background: #ffe8e5;
+    border-color: #ff998e;
+}
+
+body.modo-infantil .brasil-container article:nth-child(3) {
+    background: #dff7f7;
+    border-color: #72d0cc;
+}
+
+body.modo-infantil .brasil-container article:nth-child(4) {
+    background: #fff1d6;
+    border-color: #f3c76c;
+}
+
+/* Títulos dos cartões */
+
+body.modo-infantil .metas-container h3,
+body.modo-infantil .ameacas-container h3,
+body.modo-infantil .conservacao-container h3,
+body.modo-infantil .brasil-container h3 {
+    color: #087e9b;
+}
+
+/* Destaques coloridos */
+
+body.modo-infantil strong {
+    color: #e66b50;
+}
+
+/* Imagens dos cartões */
+
+body.modo-infantil .ameacas-container article img,
+body.modo-infantil .conservacao-container article img,
+body.modo-infantil .brasil-container article img {
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    border-radius: 18px;
+}
+
+/* Efeito ao passar o mouse */
+
+body.modo-infantil .metas-container article:hover,
+body.modo-infantil .ameacas-container article:hover,
+body.modo-infantil .conservacao-container article:hover,
+body.modo-infantil .brasil-container article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(8, 126, 155, 0.20);
+}
+
+/* Plano de ação */
+
+body.modo-infantil .plano-acao {
+    background: linear-gradient(135deg, #dff8eb, #dff6ff);
+    border: 2px solid #7ed4c4;
+    border-radius: 25px;
+}
+
+body.modo-infantil .plano-acao label {
+    background: #ffffff;
+    border: 2px solid #b5e4e5;
+    border-radius: 15px;
+}
+
+/* Quiz */
+
+body.modo-infantil .quiz {
+    background: linear-gradient(135deg, #e0f3ff, #f0e8ff);
+    border: 3px solid #86cce5;
+    border-radius: 25px;
+}
+
+body.modo-infantil .quiz button {
+    background: #ffffff;
+    border: 2px solid #8ccde1;
+    border-radius: 16px;
+    transition: 0.2s ease;
+}
+
+body.modo-infantil .quiz button:hover {
+    background: #fff0d6;
+    border-color: #f0bd58;
+    transform: scale(1.02);
+}
+
+/* Fontes */
+
+body.modo-infantil #sobre .fontes {
+    background: linear-gradient(135deg, #fff3d9, #ffe8e5);
+    border: 2px solid #f2c77b;
+    border-radius: 22px;
+}
+
+/* Conclusão */
+
+body.modo-infantil #conclusao {
+    background: linear-gradient(135deg, #c9f2ee, #e7e0ff, #fff0d6);
+    border-radius: 25px;
+}
+body.modo-infantil nav h2 {
+    color: #FFB84D;
 }
