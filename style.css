@@ -751,232 +751,466 @@ footer p {
 
 
 
+
 /* ==========================================================
-   MODO INFANTIL
-   Todas as alterações visuais desta seção afetam apenas
-   o modo infantil. O modo padrão permanece preservado.
+   OCEANO 14 | MODO INFANTIL
+   Identidade visual alegre, colorida e educativa
    ========================================================== */
 
-/* PALETA DE CORES */
+/* PALETA PRINCIPAL */
+body.modo-infantil {
+    --fundo: #082B40;
+    --cabecalho: #06465A;
+    --card: #10465A;
+    --card-claro: #18566A;
+    --borda: #26758A;
+    --destaque: #42D6C5;
+    --texto: #F2F7F5;
+    --texto-suave: #D0E7E7;
 
+    --amarelo: #FFC45C;
+    --coral: #FF927E;
+    --turquesa: #42D6C5;
+    --azul-claro: #55C8E8;
+
+    --raio: 20px;
+
+    /* IMAGEM ORIGINAL DO INÍCIO: MANTIDA */
+    --imagem-inicio-infantil: url("./imagens/tartarugainfantil.png");
+}
 
 body.modo-infantil {
-    --fundo: #EAF8E8;
-    --cabecalho: #168C83;
-    --card: #FFFFFF;
-    --card-claro: #DDF3E8;
-    --borda: #A8DCCB;
-    --destaque: #FFB84D;
-    --texto: #17483F;
-    --texto-suave: #456B60;
-    --raio: 20px;
+    background: var(--fundo);
+    color: var(--texto);
 }
 
-
-/* TÍTULOS */
-
-body.modo-infantil h1,
-body.modo-infantil h2,
-body.modo-infantil h3 {
-    color: #087e9b;
-    font-weight: 800;
-}
-
-body.modo-infantil h2 {
-    font-size: 30px;
-}
-
-body.modo-infantil h3 {
-    font-size: 21px;
-}
-
-/* PARÁGRAFOS */
-
+/* TEXTOS E TÍTULOS */
 body.modo-infantil p {
     color: var(--texto-suave);
     font-size: 16px;
     line-height: 1.7;
 }
 
+body.modo-infantil h2 {
+    color: var(--turquesa);
+    text-shadow: 0 2px 12px rgba(66, 214, 197, 0.15);
+}
+
+body.modo-infantil h3 {
+    color: var(--amarelo);
+    font-size: 21px;
+}
+
+body.modo-infantil strong {
+    color: var(--amarelo);
+}
+
+body.modo-infantil a {
+    color: var(--azul-claro);
+}
+
 /* CABEÇALHO */
-
 body.modo-infantil header {
-    background: var(--cabecalho);
+    background: rgba(6, 70, 90, 0.97);
+    border-bottom: 2px solid var(--turquesa);
 }
 
-body.modo-infantil header a {
-    color: #ffffff;
+body.modo-infantil nav h2 {
+    color: var(--amarelo);
 }
 
-/* INÍCIO */
+body.modo-infantil nav a:hover {
+    color: var(--amarelo);
+}
 
-
-/* INÍCIO INFANTIL */
+/* INÍCIO - HERO
+   Mantém a imagem e as configurações de exibição existentes. */
 body.modo-infantil #inicio {
-    min-height: 560px;
+    min-height: 0;
     height: auto;
-    padding: 55px 7%;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    text-align: left;
-
+    padding: 38px 7%;
     background-image:
         linear-gradient(
-            90deg,
-            rgba(3, 43, 65, 0.88) 0%,
-            rgba(3, 43, 65, 0.65) 48%,
-            rgba(3, 43, 65, 0.12) 100%
+            rgba(3, 43, 65, 0.48),
+            rgba(3, 43, 65, 0.67)
         ),
-        url("./imagens/tartarugainfantil.png");
-
+        var(--imagem-inicio-infantil);
     background-size: cover;
     background-position: center;
 }
 
 body.modo-infantil #inicio h1 {
-    max-width: 600px;
-    margin-bottom: 15px;
-    font-size: clamp(24px, 4vw, 35px);
+    max-width: 760px;
+    margin-bottom: 12px;
+    color: var(--amarelo);
+    font-size: clamp(28px, 4vw, 44px);
     line-height: 1.15;
-    text-align: left;
 }
 
 body.modo-infantil #inicio h2 {
-    max-width: 550px;
-    margin-bottom: 18px;
-    font-size: clamp(21px, 2.7vw, 29px);
-    text-align: left;
+    max-width: 720px;
+    margin-bottom: 13px;
+    color: #FFFFFF;
+    font-size: clamp(20px, 2.7vw, 27px);
 }
 
 body.modo-infantil #inicio p {
-    max-width: 540px;
-    margin-bottom: 12px;
-    font-size: 16px;
-    line-height: 1.7;
-    text-align: left;
+    max-width: 700px;
+    margin-bottom: 9px;
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.55;
 }
 
 body.modo-infantil #inicio button {
-    margin: 8px 8px 0 0;
+    margin: 7px 5px 0;
 }
-body.modo-infantil #inicio h1,
-body.modo-infantil #inicio h2,
-body.modo-infantil #inicio p {
-    position: relative;
-    top: -25px;
+
+/* SOBRE A ODS 14 */
+body.modo-infantil #sobre-texto p {
+    background: linear-gradient(135deg, #155D73, #10465A);
+    border: 1px solid #42AFAF;
+    border-left: 4px solid var(--turquesa);
+    border-radius: 14px;
+    color: #FFFFFF;
+}
+
+body.modo-infantil #sobre .fontes {
+    background: linear-gradient(135deg, #18566A, #10465A);
+    border: 2px solid var(--azul-claro);
+    border-radius: 18px;
+}
+
+body.modo-infantil #sobre .fontes h3 {
+    color: var(--amarelo);
 }
 
 
-/* CARTÕES */
+/* CARTÕES DO MODO INFANTIL */
 
 body.modo-infantil .metas-container article,
 body.modo-infantil .ameacas-container article,
 body.modo-infantil .conservacao-container article,
-body.modo-infantil .brasil-container article,
-body.modo-infantil .quiz,
-body.modo-infantil .plano-acao {
-    background: #ffffff;
-    color: var(--texto);
-    border: 2px solid var(--borda);
+body.modo-infantil .brasil-container article {
+    border: 2px solid #42D6C5;
     border-radius: 20px;
-    box-shadow: 0 5px 15px rgba(8, 126, 155, 0.10);
+    color: #F2F7F5;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* VARIAÇÃO DE CORES DOS CARTÕES */
+
+body.modo-infantil .metas-container article:nth-child(4n+1),
+body.modo-infantil .ameacas-container article:nth-child(4n+1),
+body.modo-infantil .conservacao-container article:nth-child(4n+1),
+body.modo-infantil .brasil-container article:nth-child(4n+1) {
+    background: linear-gradient(145deg, #16839A, #105A72);
+    border-color: #52E3D0;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+2),
+body.modo-infantil .ameacas-container article:nth-child(4n+2),
+body.modo-infantil .conservacao-container article:nth-child(4n+2),
+body.modo-infantil .brasil-container article:nth-child(4n+2) {
+    background: linear-gradient(145deg, #278B80, #176A70);
+    border-color: #FFD166;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+3),
+body.modo-infantil .ameacas-container article:nth-child(4n+3),
+body.modo-infantil .conservacao-container article:nth-child(4n+3),
+body.modo-infantil .brasil-container article:nth-child(4n+3) {
+    background: linear-gradient(145deg, #286F91, #174E70);
+    border-color: #FF9A85;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+4),
+body.modo-infantil .ameacas-container article:nth-child(4n+4),
+body.modo-infantil .conservacao-container article:nth-child(4n+4),
+body.modo-infantil .brasil-container article:nth-child(4n+4) {
+    background: linear-gradient(145deg, #16817A, #135C68);
+    border-color: #65D5F2;
+}
+
+/* TÍTULOS DOS CARTÕES */
+
+body.modo-infantil .metas-container article h3,
+body.modo-infantil .ameacas-container article h3,
+body.modo-infantil .conservacao-container article h3,
+body.modo-infantil .brasil-container article h3 {
+    color: #FFE08A;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+2) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+2) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+2) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+2) h3 {
+    color: #FFF0B5;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+3) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+3) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+3) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+3) h3 {
+    color: #FFB3A3;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+4) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+4) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+4) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+4) h3 {
+    color: #A7F3E8;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+body.modo-infantil .metas-container article:hover,
+body.modo-infantil .ameacas-container article:hover,
+body.modo-infantil .conservacao-container article:hover,
+body.modo-infantil .brasil-container article:hover {
+    transform: translateY(-5px);
+    border-color: #FFE08A;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.30);
+}
+
+
+/* VARIAÇÃO DE CORES ENTRE OS CARTÕES */
+body.modo-infantil .metas-container article:nth-child(4n+1),
+body.modo-infantil .ameacas-container article:nth-child(4n+1),
+body.modo-infantil .conservacao-container article:nth-child(4n+1),
+body.modo-infantil .brasil-container article:nth-child(4n+1) {
+    background: linear-gradient(145deg, #17677B, #104E65);
+    border-color: #42D6C5;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+2),
+body.modo-infantil .ameacas-container article:nth-child(4n+2),
+body.modo-infantil .conservacao-container article:nth-child(4n+2),
+body.modo-infantil .brasil-container article:nth-child(4n+2) {
+    background: linear-gradient(145deg, #247F79, #145B65);
+    border-color: #FFC45C;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+3),
+body.modo-infantil .ameacas-container article:nth-child(4n+3),
+body.modo-infantil .conservacao-container article:nth-child(4n+3),
+body.modo-infantil .brasil-container article:nth-child(4n+3) {
+    background: linear-gradient(145deg, #245F7A, #12465F);
+    border-color: #FF927E;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+4),
+body.modo-infantil .ameacas-container article:nth-child(4n+4),
+body.modo-infantil .conservacao-container article:nth-child(4n+4),
+body.modo-infantil .brasil-container article:nth-child(4n+4) {
+    background: linear-gradient(145deg, #176F70, #12545F);
+    border-color: #55C8E8;
+}
+
+/* TÍTULOS DOS CARTÕES */
+body.modo-infantil .metas-container article:nth-child(4n+1) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+1) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+1) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+1) h3 {
+    color: #FFC45C;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+2) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+2) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+2) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+2) h3 {
+    color: #FFE09A;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+3) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+3) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+3) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+3) h3 {
+    color: #FFB3A5;
+}
+
+body.modo-infantil .metas-container article:nth-child(4n+4) h3,
+body.modo-infantil .ameacas-container article:nth-child(4n+4) h3,
+body.modo-infantil .conservacao-container article:nth-child(4n+4) h3,
+body.modo-infantil .brasil-container article:nth-child(4n+4) h3 {
+    color: #8CEDE0;
 }
 
 /* TEXTOS DOS CARTÕES */
-
 body.modo-infantil .metas-container p,
 body.modo-infantil .ameacas-container p,
 body.modo-infantil .conservacao-container p,
-body.modo-infantil .brasil-container p,
-body.modo-infantil .quiz p {
-    color: var(--texto-suave);
+body.modo-infantil .brasil-container p {
+    color: #F2F7F5;
 }
 
-/* IMAGENS DOS CARTÕES */
-
-body.modo-infantil .ameacas-container article img,
-body.modo-infantil .conservacao-container article img,
-body.modo-infantil .brasil-container article img,
-body.modo-infantil #sobre-conteudo > img {
-    border-radius: 16px;
+body.modo-infantil .ameacas-container strong {
+    color: var(--amarelo);
 }
 
-/* FONTES E INFORMAÇÕES */
-
-body.modo-infantil #sobre .fontes {
-    background: #ffffff;
-    border: 2px solid var(--borda);
-    border-radius: 16px;
-    color: var(--texto);
+/* EFEITO AO PASSAR O MOUSE */
+body.modo-infantil .metas-container article:hover,
+body.modo-infantil .ameacas-container article:hover,
+body.modo-infantil .conservacao-container article:hover,
+body.modo-infantil .brasil-container article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28);
+    border-color: var(--amarelo);
 }
 
 /* PLANO DE AÇÃO */
-
-body.modo-infantil .plano-acao label {
-    background: #e5f6f9;
-    color: var(--texto);
-    border-radius: 14px;
-    font-size: 15px;
-    padding: 12px;
+body.modo-infantil .plano-acao {
+    background: linear-gradient(145deg, #155F73, #10465A);
+    border: 2px solid var(--turquesa);
+    border-radius: 20px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.20);
 }
 
-/* BOTÕES */
+body.modo-infantil .plano-acao h3 {
+    color: var(--amarelo);
+}
 
-body.modo-infantil button {
-    border-radius: 25px;
-    font-size: 14px;
+body.modo-infantil .plano-acao label {
+    background: #1B6578;
+    border: 1px solid #398D9B;
+    border-radius: 13px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+body.modo-infantil .plano-acao label:hover {
+    background: #247F79;
+    border-color: var(--amarelo);
+}
+
+body.modo-infantil .plano-acao input[type="checkbox"] {
+    accent-color: var(--amarelo);
+}
+
+body.modo-infantil #resultado-plano {
+    color: var(--amarelo);
+}
+
+/* QUIZ */
+body.modo-infantil .quiz {
+    background: linear-gradient(145deg, #155F73, #10465A);
+    border: 2px solid var(--azul-claro);
+    border-radius: 20px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.20);
+}
+
+body.modo-infantil .quiz h3 {
+    color: var(--amarelo);
+}
+
+body.modo-infantil .quiz p,
+body.modo-infantil .quiz label {
+    color: #FFFFFF;
 }
 
 body.modo-infantil .quiz button {
-    background: #dff4f8;
-    color: #153b4a;
-    border: 1px solid #a9dce5;
+    background: #1B7180;
+    border: 2px solid #42AFAF;
     border-radius: 14px;
+    color: #FFFFFF;
+    font-weight: 700;
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
 }
 
 body.modo-infantil .quiz button:hover {
-    background: #c7edf3;
+    background: #247F79;
+    border-color: var(--amarelo);
+    transform: translateY(-3px);
+}
+
+body.modo-infantil #resultado {
+    color: var(--amarelo);
+}
+
+/* BOTÕES GERAIS */
+body.modo-infantil button {
+    background: var(--amarelo);
+    border: 2px solid var(--amarelo);
+    border-radius: 25px;
+    color: #082B40;
+    font-size: 14px;
+    font-weight: 800;
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+body.modo-infantil button:hover {
+    background: var(--coral);
+    border-color: var(--coral);
+    color: #082B40;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.20);
 }
 
 /* CONCLUSÃO */
-
 body.modo-infantil #conclusao {
-    background: linear-gradient(145deg, #dff4f8, #ffffff);
-    color: var(--texto);
+    background: linear-gradient(145deg, #176F70, #10465A);
+    border: 2px solid var(--amarelo);
+    border-radius: 22px;
+}
+
+body.modo-infantil #conclusao h2 {
+    color: var(--amarelo);
 }
 
 body.modo-infantil #conclusao p {
-    color: var(--texto-suave);
+    color: #FFFFFF;
 }
 
 /* RODAPÉ */
-
 body.modo-infantil footer {
-    background: #087e9b;
+    background: #06465A;
+    border-top: 2px solid var(--turquesa);
 }
 
-body.modo-infantil footer p,
-body.modo-infantil footer a {
-    color: #ffffff;
+body.modo-infantil footer p {
+    color: #FFFFFF;
 }
 
-/* BOTÃO DE ALTERNAR MODO EM TELAS MENORES */
+/* DETALHES DECORATIVOS */
+body.modo-infantil li::marker {
+    color: var(--amarelo);
+}
 
+body.modo-infantil input[type="checkbox"] {
+    accent-color: var(--turquesa);
+}
+
+/* ACESSIBILIDADE */
+body.modo-infantil button:focus-visible,
+body.modo-infantil a:focus-visible,
+body.modo-infantil input:focus-visible {
+    outline: 3px solid var(--amarelo);
+    outline-offset: 4px;
+}
+
+/* RESPONSIVIDADE
+   Mantém os ajustes de espaçamento já utilizados. */
 @media (max-width: 980px) {
     #alternar-modo {
-        font-size: 13px;
+        margin-top: 5px;
     }
 }
 
-/* CELULARES */
-
 @media (max-width: 700px) {
-
     #alternar-modo {
-        font-size: 12px;
-        padding: 8px 12px;
+        min-height: 42px;
+        padding: 10px 16px;
+        font-size: 13px;
     }
 
     body.modo-infantil p {
@@ -990,241 +1224,130 @@ body.modo-infantil footer a {
     }
 
     body.modo-infantil #inicio h1 {
-        font-size: 32px;
+        font-size: clamp(27px, 7vw, 36px);
     }
 
     body.modo-infantil #inicio h2 {
-        font-size: 23px;
+        font-size: 21px;
     }
 
     body.modo-infantil #inicio p {
-        font-size: 15px;
+        font-size: 14px;
     }
 }
 
-/* CELULARES PEQUENOS */
-
 @media (max-width: 420px) {
-
     body.modo-infantil #inicio {
         padding: 26px 6%;
     }
 }
-
-/* =========================================
-   MODO INFANTIL — OCEANO MAIS VIVO
-   Não altera o #inicio.
-   ========================================= */
-
-/* Fundo das páginas */
-
-body.modo-infantil #sobre,
-body.modo-infantil #metas,
-body.modo-infantil #ameacas,
-body.modo-infantil #conservacao,
-body.modo-infantil #brasil,
-body.modo-infantil #explore {
-    background:
-        radial-gradient(circle at 5% 10%, #d5f6f3 0, transparent 25%),
-        radial-gradient(circle at 95% 85%, #fff0d2 0, transparent 25%),
-        #eafaff;
+/* INÍCIO INFANTIL - TEXTO NA LATERAL ESQUERDA */
+body.modo-infantil #inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    padding: 55px 8%;
 }
 
-/* Títulos principais */
-
-body.modo-infantil #sobre > h2,
-body.modo-infantil #metas > h2,
-body.modo-infantil #ameacas > h2,
-body.modo-infantil #conservacao > h2,
-body.modo-infantil #brasil > h2,
-body.modo-infantil #explore > h2 {
-    color: #087e9b;
-    text-shadow: 2px 3px 0 #b8edf0;
+body.modo-infantil #inicio h1,
+body.modo-infantil #inicio h2,
+body.modo-infantil #inicio p {
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
 }
 
-/* Cartões */
-
-body.modo-infantil .metas-container article,
-body.modo-infantil .ameacas-container article,
-body.modo-infantil .conservacao-container article,
-body.modo-infantil .brasil-container article {
-    border: 2px solid transparent;
-    border-radius: 24px;
-    box-shadow: 0 7px 18px rgba(24, 104, 130, 0.13);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+body.modo-infantil #inicio h1,
+body.modo-infantil #inicio h2,
+body.modo-infantil #inicio p {
+    max-width: 520px;
 }
 
-/* Paleta variada das metas */
-
-body.modo-infantil .metas-container article:nth-child(4n+1) {
-    background: #dff5ff;
-    border-color: #64c8e5;
+body.modo-infantil #inicio button {
+    align-self: flex-start;
 }
 
-body.modo-infantil .metas-container article:nth-child(4n+2) {
-    background: #e3f8e9;
-    border-color: #7ed49a;
+/* CELULAR: mantém o texto centralizado para facilitar a leitura */
+@media (max-width: 700px) {
+    body.modo-infantil #inicio {
+        align-items: center;
+        text-align: center;
+    }
+
+    body.modo-infantil #inicio h1,
+    body.modo-infantil #inicio h2,
+    body.modo-infantil #inicio p {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    body.modo-infantil #inicio button {
+        align-self: center;
+    }
+}
+body.modo-infantil #inicio h1 {
+    font-size: 29px;
+}
+body.modo-infantil #inicio h2 {
+    font-size: 20px;
+}
+body.modo-infantil #inicio {
+    justify-content: flex-start;
+    padding-top: 12px;
+}
+/* SOMBRAS COLORIDAS DOS CARTÕES INFANTIS */
+
+body.modo-infantil .metas-container article:nth-child(4n+1),
+body.modo-infantil .ameacas-container article:nth-child(4n+1),
+body.modo-infantil .conservacao-container article:nth-child(4n+1),
+body.modo-infantil .brasil-container article:nth-child(4n+1) {
+    box-shadow: 0 6px 22px rgba(66, 214, 197, 0.22);
 }
 
-body.modo-infantil .metas-container article:nth-child(4n+3) {
-    background: #fff1d6;
-    border-color: #f3c76c;
+body.modo-infantil .metas-container article:nth-child(4n+2),
+body.modo-infantil .ameacas-container article:nth-child(4n+2),
+body.modo-infantil .conservacao-container article:nth-child(4n+2),
+body.modo-infantil .brasil-container article:nth-child(4n+2) {
+    box-shadow: 0 6px 22px rgba(255, 209, 102, 0.20);
 }
 
-body.modo-infantil .metas-container article:nth-child(4n) {
-    background: #f1e8ff;
-    border-color: #bda0ed;
+body.modo-infantil .metas-container article:nth-child(4n+3),
+body.modo-infantil .ameacas-container article:nth-child(4n+3),
+body.modo-infantil .conservacao-container article:nth-child(4n+3),
+body.modo-infantil .brasil-container article:nth-child(4n+3) {
+    box-shadow: 0 6px 22px rgba(255, 154, 133, 0.20);
 }
 
-/* Ameaças */
-
-body.modo-infantil .ameacas-container article:nth-child(1) {
-    background: #ffe8e5;
-    border-color: #ff998e;
+body.modo-infantil .metas-container article:nth-child(4n+4),
+body.modo-infantil .ameacas-container article:nth-child(4n+4),
+body.modo-infantil .conservacao-container article:nth-child(4n+4),
+body.modo-infantil .brasil-container article:nth-child(4n+4) {
+    box-shadow: 0 6px 22px rgba(101, 213, 242, 0.22);
 }
 
-body.modo-infantil .ameacas-container article:nth-child(2) {
-    background: #fff1d6;
-    border-color: #f3c76c;
+/* BOTÕES DO MODO INFANTIL */
+
+body.modo-infantil button {
+    border: 2px solid #65D5F2;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #168B9B, #12677D);
+    color: #FFFFFF;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(66, 214, 197, 0.22);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
 }
 
-body.modo-infantil .ameacas-container article:nth-child(3) {
-    background: #dff3ff;
-    border-color: #72c6e8;
+body.modo-infantil button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #20A99F, #16839A);
+    box-shadow: 0 7px 18px rgba(66, 214, 197, 0.35);
 }
 
-body.modo-infantil .ameacas-container article:nth-child(4) {
-    background: #eee5ff;
-    border-color: #b69ae8;
-}
-
-/* Soluções */
-
-body.modo-infantil .conservacao-container article:nth-child(1) {
-    background: #e0f8e9;
-    border-color: #7ed49a;
-}
-
-body.modo-infantil .conservacao-container article:nth-child(2) {
-    background: #fff0d4;
-    border-color: #f1c66d;
-}
-
-body.modo-infantil .conservacao-container article:nth-child(3) {
-    background: #dff7f7;
-    border-color: #72d0cc;
-}
-
-body.modo-infantil .conservacao-container article:nth-child(4) {
-    background: #eee7ff;
-    border-color: #b69ae8;
-}
-
-/* Brasil */
-
-body.modo-infantil .brasil-container article:nth-child(1) {
-    background: #e0f8e9;
-    border-color: #7ed49a;
-}
-
-body.modo-infantil .brasil-container article:nth-child(2) {
-    background: #ffe8e5;
-    border-color: #ff998e;
-}
-
-body.modo-infantil .brasil-container article:nth-child(3) {
-    background: #dff7f7;
-    border-color: #72d0cc;
-}
-
-body.modo-infantil .brasil-container article:nth-child(4) {
-    background: #fff1d6;
-    border-color: #f3c76c;
-}
-
-/* Títulos dos cartões */
-
-body.modo-infantil .metas-container h3,
-body.modo-infantil .ameacas-container h3,
-body.modo-infantil .conservacao-container h3,
-body.modo-infantil .brasil-container h3 {
-    color: #087e9b;
-}
-
-/* Destaques coloridos */
-
-body.modo-infantil strong {
-    color: #e66b50;
-}
-
-/* Imagens dos cartões */
-
-body.modo-infantil .ameacas-container article img,
-body.modo-infantil .conservacao-container article img,
-body.modo-infantil .brasil-container article img {
-    border: 3px solid rgba(255, 255, 255, 0.9);
-    border-radius: 18px;
-}
-
-/* Efeito ao passar o mouse */
-
-body.modo-infantil .metas-container article:hover,
-body.modo-infantil .ameacas-container article:hover,
-body.modo-infantil .conservacao-container article:hover,
-body.modo-infantil .brasil-container article:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 24px rgba(8, 126, 155, 0.20);
-}
-
-/* Plano de ação */
-
-body.modo-infantil .plano-acao {
-    background: linear-gradient(135deg, #dff8eb, #dff6ff);
-    border: 2px solid #7ed4c4;
-    border-radius: 25px;
-}
-
-body.modo-infantil .plano-acao label {
-    background: #ffffff;
-    border: 2px solid #b5e4e5;
-    border-radius: 15px;
-}
-
-/* Quiz */
-
-body.modo-infantil .quiz {
-    background: linear-gradient(135deg, #e0f3ff, #f0e8ff);
-    border: 3px solid #86cce5;
-    border-radius: 25px;
-}
-
-body.modo-infantil .quiz button {
-    background: #ffffff;
-    border: 2px solid #8ccde1;
-    border-radius: 16px;
-    transition: 0.2s ease;
-}
-
-body.modo-infantil .quiz button:hover {
-    background: #fff0d6;
-    border-color: #f0bd58;
-    transform: scale(1.02);
-}
-
-/* Fontes */
-
-body.modo-infantil #sobre .fontes {
-    background: linear-gradient(135deg, #fff3d9, #ffe8e5);
-    border: 2px solid #f2c77b;
-    border-radius: 22px;
-}
-
-/* Conclusão */
-
-body.modo-infantil #conclusao {
-    background: linear-gradient(135deg, #c9f2ee, #e7e0ff, #fff0d6);
-    border-radius: 25px;
-}
-body.modo-infantil nav h2 {
-    color: #FFB84D;
+body.modo-infantil button:active {
+    transform: translateY(0);
 }
