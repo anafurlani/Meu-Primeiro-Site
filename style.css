@@ -11,7 +11,7 @@
     --card-claro: #103b54;
     --borda: #164b63;
     --destaque: #38d6d0;
-    --texto: #ffffff;
+    --texto: #38d6d0;;
     --texto-suave: #d2e2e9;
     --sombra: 0 12px 30px rgba(0, 0, 0, 0.22);
     --raio: 16px;
@@ -148,9 +148,14 @@ main {
 }
 
 .pagina {
+    display: none;
     min-height: 70vh;
     padding: clamp(32px, 5vw, 62px) clamp(16px, 3vw, 34px);
     margin: 0 0 28px;
+}
+
+.pagina.ativa {
+    display: block;
 }
 
 .pagina > h2,
@@ -523,12 +528,16 @@ input:focus-visible {
 
 #conclusao h2 {
     max-width: 850px;
+    width: 100%;
     font-size: clamp(26px, 3.5vw, 36px);
+    text-align: center;
 }
 
 #conclusao p {
     max-width: 760px;
+    width: 100%;
     color: var(--texto-suave);
+    text-align: center;
 }
 
 #conclusao button {
@@ -828,7 +837,7 @@ body.modo-infantil nav a:hover {
 body.modo-infantil #inicio {
     min-height: 0;
     height: auto;
-    padding: 38px 7%;
+    padding: 45px 7%;
     background-image:
         linear-gradient(
             rgba(3, 43, 65, 0.48),
@@ -843,7 +852,7 @@ body.modo-infantil #inicio h1 {
     max-width: 760px;
     margin-bottom: 12px;
     color: var(--amarelo);
-    font-size: clamp(28px, 4vw, 44px);
+    font-size: clamp(40px, 4vw, 54px);
     line-height: 1.15;
 }
 
@@ -851,7 +860,7 @@ body.modo-infantil #inicio h2 {
     max-width: 720px;
     margin-bottom: 13px;
     color: #FFFFFF;
-    font-size: clamp(20px, 2.7vw, 27px);
+    font-size: clamp(50px, 2.7vw, 57px);
 }
 
 body.modo-infantil #inicio p {
@@ -1168,7 +1177,7 @@ body.modo-infantil #conclusao h2 {
 }
 
 body.modo-infantil #conclusao p {
-    color: #FFFFFF;
+    color: #082b43;
 }
 
 /* RODAPÉ */
@@ -1262,7 +1271,8 @@ body.modo-infantil #inicio p {
 body.modo-infantil #inicio h1,
 body.modo-infantil #inicio h2,
 body.modo-infantil #inicio p {
-    max-width: 520px;
+    max-width: 500px;
+    font-size: 16px;
 }
 
 body.modo-infantil #inicio button {
@@ -1289,14 +1299,20 @@ body.modo-infantil #inicio button {
     }
 }
 body.modo-infantil #inicio h1 {
-    font-size: 29px;
+    font-size: 32px;
 }
 body.modo-infantil #inicio h2 {
     font-size: 20px;
 }
+/* TAMANHO DO INÍCIO - MODO INFANTIL */
 body.modo-infantil #inicio {
-    justify-content: flex-start;
-    padding-top: 12px;
+    min-height: calc(100vh - 80px);
+    height: auto;
+    box-sizing: border-box;
+    justify-content: center;
+    padding: 35px 8% 55px;
+    background-size: cover;
+    background-position: center;
 }
 /* SOMBRAS COLORIDAS DOS CARTÕES INFANTIS */
 
@@ -1350,4 +1366,311 @@ body.modo-infantil button:hover {
 
 body.modo-infantil button:active {
     transform: translateY(0);
+}
+
+/* CORREÇÃO DO ALINHAMENTO DAS IMAGENS - SOMENTE MODO INFANTIL */
+body.modo-infantil #ameacas .ameacas-container article {
+    display: block !important;
+}
+
+body.modo-infantil #ameacas .ameacas-container article > img:not([hidden]) {
+    display: block !important;
+    float: none !important;
+}
+
+body.modo-infantil #ameacas .ameacas-container article > h3,
+body.modo-infantil #ameacas .ameacas-container article > p {
+    display: block !important;
+    float: none !important;
+    clear: both;
+    width: 100%;
+}
+.ameacas-container img[hidden] {
+    display: none !important;
+}
+
+.redes img{
+    height: 50px;
+    width: 50px;
+}
+/* ==========================================================
+   OCEANO 14 | MODO CLARO
+   ========================================================== */
+
+body.modo-claro {
+    --fundo: #eaf5f7;
+    --cabecalho: #d2e9ed;
+    --card: #ffffff;
+    --card-claro: #dceff1;
+    --borda: #a9d1d8;
+    --destaque: #087f83;
+    --texto: #173b49;
+    --texto-suave: #385b66;
+
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* Cabeçalho */
+body.modo-claro header {
+    background: rgba(210, 233, 237, 0.97);
+    border-bottom: 1px solid var(--borda);
+}
+
+body.modo-claro nav a {
+    color: var(--texto);
+}
+
+/* Cartões */
+body.modo-claro .metas-container article,
+body.modo-claro .ameacas-container article,
+body.modo-claro .conservacao-container article,
+body.modo-claro .brasil-container article,
+body.modo-claro .plano-acao,
+body.modo-claro .quiz {
+    background: #ffffff;
+    border-color: var(--borda);
+}
+
+body.modo-claro .plano-acao label,
+body.modo-claro .quiz button {
+    background: var(--card-claro);
+    color: var(--texto);
+    border-color: var(--borda);
+}
+
+/* Textos */
+body.modo-claro .metas-container p,
+body.modo-claro .ameacas-container p,
+body.modo-claro .conservacao-container p,
+body.modo-claro .brasil-container p,
+body.modo-claro .quiz p,
+body.modo-claro #resultado-plano {
+    color: var(--texto-suave);
+}
+
+/* Sobre */
+body.modo-claro #sobre-texto p,
+body.modo-claro #sobre .fontes {
+    background: #ffffff;
+    color: var(--texto);
+}
+
+/* Conclusão */
+body.modo-claro #conclusao {
+    background: linear-gradient(145deg, #d2e9ed, #ffffff);
+}
+
+/* Rodapé */
+body.modo-claro footer {
+    background: var(--cabecalho);
+}
+
+body.modo-claro footer p {
+    color: var(--texto-suave);
+}
+
+/* Botão de tema */
+#btnTema {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--destaque);
+    border-radius: 50%;
+    background: var(--card);
+    color: var(--texto);
+    font-size: 19px;
+}
+
+/* ==========================================================
+   MODO CLARO + INFANTIL | CORES DOS CARTÕES
+   ========================================================== */
+
+/* Primeiro grupo: azul claro */
+body.modo-infantil.modo-claro .metas-container article:nth-child(4n+1),
+body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+1),
+body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+1),
+body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+1) {
+    background: linear-gradient(145deg, #DDF5F7, #C5E9EF);
+    border-color: #42BFC5;
+}
+
+/* Segundo grupo: verde claro */
+body.modo-infantil.modo-claro .metas-container article:nth-child(4n+2),
+body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+2),
+body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+2),
+body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+2) {
+    background: linear-gradient(145deg, #E0F4E9, #C9EADB);
+    border-color: #68B99B;
+}
+
+/* Terceiro grupo: azul */
+body.modo-infantil.modo-claro .metas-container article:nth-child(4n+3),
+body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+3),
+body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+3),
+body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+3) {
+    background: linear-gradient(145deg, #E1EDFA, #CCDEF2);
+    border-color: #83AEDD;
+}
+
+/* Quarto grupo: verde-água */
+body.modo-infantil.modo-claro .metas-container article:nth-child(4n+4),
+body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+4),
+body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+4),
+body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+4) {
+    background: linear-gradient(145deg, #D9F3EF, #BFE8E0);
+    border-color: #65BDB0;
+}
+
+/* TÍTULOS DOS CARTÕES */
+body.modo-infantil.modo-claro .metas-container article h3,
+body.modo-infantil.modo-claro .ameacas-container article h3,
+body.modo-infantil.modo-claro .conservacao-container article h3,
+body.modo-infantil.modo-claro .brasil-container article h3 {
+    color: #126B76;
+}
+
+/* TEXTOS DOS CARTÕES */
+body.modo-infantil.modo-claro .metas-container article p,
+body.modo-infantil.modo-claro .ameacas-container article p,
+body.modo-infantil.modo-claro .conservacao-container article p,
+body.modo-infantil.modo-claro .brasil-container article p {
+    color: #294F5B;
+}
+
+/* SOMBRAS SUAVES */
+body.modo-infantil.modo-claro .metas-container article,
+body.modo-infantil.modo-claro .ameacas-container article,
+body.modo-infantil.modo-claro .conservacao-container article,
+body.modo-infantil.modo-claro .brasil-container article {
+    box-shadow: 0 5px 16px rgba(30, 90, 100, 0.12);
+}
+/* CORREÇÃO DA NAVEGAÇÃO */
+
+.pagina {
+    display: none !important;
+}
+
+.pagina.ativa {
+    display: block !important;
+}
+
+#inicio.pagina.ativa,
+#conclusao.pagina.ativa {
+    display: flex !important;
+}
+/* TESTE PARA RECUPERAR O CONTEÚDO */
+
+main {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+main > section.pagina {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    max-height: none !important;
+}
+main > section#conclusao.pagina {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+/* RESTAURAR CENTRALIZAÇÃO DO INÍCIO */
+
+#inicio {
+    align-items: center;
+    text-align: center;
+}
+
+#inicio h1,
+#inicio h2,
+#inicio > p {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+/* ACESSIBILIDADE - TAMARA */
+.acessibilidade-tamara {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    gap: 15px;
+    margin-left: 35px;
+}
+
+.acessibilidade-tamara h3,
+.acessibilidade-tamara p {
+    width: 100%;
+    text-align: center;
+}
+
+.video-tamara {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-tamara video {
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* AJUSTE PARA CELULARES */
+@media (max-width: 700px) {
+    .video-tamara video {
+        max-height: 280px;
+    }
+}
+/* ACESSIBILIDADE - TUTI */
+.acessibilidade-tuti {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    gap: 15px;
+    margin-left: 35px;
+}
+
+.acessibilidade-tuti h3,
+.acessibilidade-tuti p {
+    width: 100%;
+    text-align: center;
+}
+
+.video-tuti {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-tuti video {
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* AJUSTE PARA CELULARES */
+@media (max-width: 700px) {
+    .video-tuti video {
+        max-height: 280px;
+    }
 }

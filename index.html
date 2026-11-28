@@ -21,61 +21,30 @@
             <h2>OCEANO 14</h2>
 
             <ul>
+    <li><a href="#" onclick="mostrarPagina('inicio'); return false;">Início</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('inicio')">
-                        Início
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('sobre'); return false;">Sobre</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('sobre')">
-                        A ODS 14
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('metas'); return false;">Metas</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('metas')">
-                        Metas da ONU
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('ameacas'); return false;">Ameaças</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('ameacas')">
-                        Desafios
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('conservacao'); return false;">Conservação</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('conservacao')">
-                        Soluções
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('brasil'); return false;">Brasil</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('brasil')">
-                        No Brasil
-                    </a>
-                </li>
+    <li><a href="#" onclick="mostrarPagina('explore'); return false;">Explore</a></li>
 
-                <li>
-                    <a href="#" onclick="mostrarPagina('explore')">
-                        Explore
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#" onclick="mostrarPagina('conclusao')">
-                        Conclusão
-                    </a>
-                </li>
-
-            </ul>
+    <li><a href="#" onclick="mostrarPagina('conclusao'); return false;">Conclusão</a></li>
+</ul>
 
             <!-- BOTÃO PARA ALTERNAR O MODO DE LEITURA -->
             <button id="alternar-modo" type="button">
                 Modo infantil
             </button>
+            <button id="btnTema" type="button" aria-label="Ativar modo claro">
+    ☀️
+</button>
 
         </nav>
 
@@ -123,7 +92,6 @@
                     Mas nem tudo está bem nos mares. O lixo, a pesca exagerada e outros problemas ameaçam os animais e seus ambientes. Ao longo do site, você vai conhecer esses desafios e descobrir como pequenas atitudes podem ajudar a mudar essa situação.
                 </span>
             </p>
-
             <button onclick="mostrarPagina('sobre')">
                 CONHEÇA A ODS 14
             </button>
@@ -205,9 +173,49 @@
 
                 </div>
 
-                <img src="./imagens/coraissobre.jpg" alt="Recifes de corais no oceano">
+                
+<!-- ACESSIBILIDADE - MODO PADRÃO -->
+<div class="acessibilidade-tamara" data-modo="padrao">
 
-            </div>
+    <h3>Acessibilidade: o oceano também pode ser ouvido!</h3>
+
+    <p>
+        O OCEANO 14 acredita que o conhecimento deve ser acessível
+        a todos. Por isso, a Tamara apresenta uma explicação narrada
+        sobre os oceanos, permitindo que pessoas com deficiência
+        visual também possam conhecer e explorar esse conteúdo.
+    </p>
+
+    <div class="video-tamara">
+        <video controls preload="metadata"
+               aria-label="Vídeo com explicação narrada da Tamara sobre o OCEANO 14">
+            <source src="./video/video-tamara.mp4" type="video/mp4">
+            Seu navegador não consegue reproduzir este vídeo.
+        </video>
+    </div>
+</div>
+
+<!-- ACESSIBILIDADE - MODO INFANTIL -->
+<div class="acessibilidade-tuti" data-modo="infantil">
+
+    <h3>Aprendendo com a Tuti: vamos cuidar dos oceanos?</h3>
+
+    <p>
+        A Tuti é uma tartaruguinha que vai te acompanhar em uma
+        aventura pelo mundo dos oceanos! Com uma explicação
+        divertida e fácil de entender, ela vai mostrar por que
+        precisamos proteger a vida marinha e cuidar do nosso planeta.
+    </p>
+
+    <div class="video-tuti">
+        <video controls preload="metadata"
+               aria-label="Vídeo educativo da Tuti sobre a preservação dos oceanos">
+            <source src="./video/video-tuti.mp4" type="video/mp4">
+            Seu navegador não consegue reproduzir este vídeo.
+        </video>
+    </div>
+
+</div>
 
             <div class="fontes">
 
@@ -395,10 +403,9 @@
             </p>
 
             <div class="ameacas-container">
-
+                <article>
 <img src="./imagens/lixo.jpg" data-modo="padrao" alt="Lixo no oceano">
-
-<img src="./imagens/lixo-infantil.jpeg" data-modo="infantil" hidden alt="Ilustração de resíduos plásticos no oceano">
+<img src="./imagens/lixo-infantil.jpeg" data-modo="infantil" hidden>
                     <h3>Poluição por plásticos</h3>
 
                     <p>
@@ -662,7 +669,8 @@
 
                 <article>
 
-                    <img src="./imagens/educação.jpg" alt="Educação ambiental e conscientização">
+                    <img src="./imagens/educação.jpg" data-modo="padrao" alt="Educação ambiental e conscientização">
+                    <img src="./imagens/educacao-infantil.jpg" data-modo="infantil" hidden>
 
                     <h3>Educação ambiental</h3>
 
@@ -682,7 +690,8 @@
 
                 <article>
 
-                    <img src="./imagens/consumo.jpg" alt="Consumo sustentável">
+                    <img src="./imagens/consumo.jpg" data-modo="padrao" alt="Consumo sustentável">
+                    <img src="./imagens/consumo-infantil.jpg" data-modo="infantil" hidden>
 
                     <h3>Consumo sustentável</h3>
 
@@ -702,7 +711,8 @@
 
                 <article>
 
-                    <img src="./imagens/proteção.jpg" alt="Proteção dos ecossistemas marinhos">
+                    <img src="./imagens/proteção.jpg" data-modo="padrao" alt="Proteção dos ecossistemas marinhos">
+                    <img src="./imagens/proteção-infantil.jpg" data-modo="infantil" hidden>
 
                     <h3>Proteção ambiental</h3>
 
@@ -722,7 +732,8 @@
 
                 <article>
 
-                    <img src="./imagens/pesquisa.jpg" alt="Pesquisa científica sobre os oceanos">
+                    <img src="./imagens/pesquisa.jpg" data-modo="padrao" alt="Pesquisa científica sobre os oceanos">
+                    <img src="./imagens/pesquisa-infantil.jpg" data-modo="infantil" hidden>
 
                     <h3>Pesquisa e tecnologia</h3>
 
@@ -764,8 +775,9 @@
 
                 <article>
 
-                    <img src="./imagens/ecossistemas-brasil.jpg"
+                    <img src="./imagens/ecossistemas-brasil.jpg" data-modo="padrao"
                          alt="Ecossistemas marinhos brasileiros">
+                         <img src="./imagens/riqueza-infantil.jpeg" data-modo="infantil" hidden>
 
                     <h3>Riqueza natural</h3>
 
@@ -786,8 +798,9 @@
 
                 <article>
 
-                    <img src="./imagens/desafios-brasil.jpg"
+                    <img src="./imagens/desafios-brasil.jpg" data-modo="padrao"
                          alt="Impactos ambientais na costa brasileira">
+                         <img src="./imagens/melhorar-infantil.jpeg" data-modo="infantil" hidden>
 
                     <h3>O que precisa avançar?</h3>
 
@@ -820,8 +833,9 @@
 
                 <article>
 
-                    <img src="./imagens/conservação.jpg"
+                    <img src="./imagens/conservação.jpg" data-modo="padrao"
                          alt="Preservação da vida marinha no Brasil">
+                         <img src="./imagens/brasil-infantil.jpeg" data-modo="infantil" hidden>
 
                     <h3>Por que o Brasil é importante?</h3>
 
@@ -842,8 +856,9 @@
 
                 <article>
 
-                    <img src="./imagens/acoes-brasil.jpg"
+                    <img src="./imagens/acoes-brasil.jpg" data-modo="padrao"
                          alt="Área marinha protegida no Brasil">
+                         <img src="./imagens/acoes-infantil.jpeg" data-modo="infantil" hidden>
 
                     <h3>Ações e iniciativas</h3>
 
@@ -886,50 +901,73 @@
                 </span>
             </p>
 
-            <div class="quiz">
+            
+<div class="quiz">
 
-                <h3>Desafio OCEANO 14</h3>
+    <h3>Desafio OCEANO 14</h3>
 
-                <p>
-                    <span data-modo="padrao">
-                        Qual é o principal objetivo da ODS 14?
-                    </span>
-                    <span data-modo="infantil" hidden>
-                        Qual é a missão principal da ODS 14?
-                    </span>
-                </p>
+    <p>Responda às cinco perguntas e teste seus conhecimentos sobre a preservação dos oceanos!</p>
 
-                <button onclick="verificarResposta('a')">
-                    <span data-modo="padrao">
-                        A - Incentivar o turismo marítimo.
-                    </span>
-                    <span data-modo="infantil" hidden>
-                        A - Construir mais hotéis perto do mar.
-                    </span>
-                </button>
+    <!-- PERGUNTA 1 -->
+    <div class="pergunta">
+        <h4>1. Qual é o principal objetivo da ODS 14?</h4>
 
-                <button onclick="verificarResposta('b')">
-                    <span data-modo="padrao">
-                        B - Conservar e utilizar sustentavelmente
-                        os oceanos.
-                    </span>
-                    <span data-modo="infantil" hidden>
-                        B - Cuidar dos oceanos e dos animais marinhos, utilizando os recursos do mar com responsabilidade.
-                    </span>
-                </button>
+        <button type="button" onclick="verificarResposta('a', 1)">A) Incentivar o turismo marítimo.</button>
+        <button type="button" onclick="verificarResposta('b', 1)">B) Conservar e utilizar sustentavelmente os oceanos.</button>
+        <button type="button" onclick="verificarResposta('c', 1)">C) Ampliar a exploração dos recursos marinhos.</button>
 
-                <button onclick="verificarResposta('c')">
-                    <span data-modo="padrao">
-                        C - Ampliar a exploração dos recursos marinhos.
-                    </span>
-                    <span data-modo="infantil" hidden>
-                        C - Retirar cada vez mais recursos do mar, sem se preocupar com a natureza.
-                    </span>
-                </button>
+        <div id="resultado-1"></div>
+    </div>
 
-                <p id="resultado"></p>
+    <!-- PERGUNTA 2 -->
+    <div class="pergunta">
+        <h4>2. Qual atitude contribui diretamente para diminuir a quantidade de plástico que chega aos oceanos?</h4>
 
-            </div>
+        <button type="button" onclick="verificarResposta('a', 2)">A) Descartar embalagens em terrenos vazios.</button>
+        <button type="button" onclick="verificarResposta('b', 2)">B) Reduzir o uso de plásticos descartáveis e fazer o descarte correto.</button>
+        <button type="button" onclick="verificarResposta('c', 2)">C) Enterrar resíduos na areia.</button>
+        <button type="button" onclick="verificarResposta('d', 2)">D) Jogar o lixo em rios menores.</button>
+
+        <div id="resultado-2"></div>
+    </div>
+
+    <!-- PERGUNTA 3 -->
+    <div class="pergunta">
+        <h4>3. Por que os recifes de corais são importantes para a vida marinha?</h4>
+
+        <button type="button" onclick="verificarResposta('a', 3)">A) Porque impedem a circulação da água.</button>
+        <button type="button" onclick="verificarResposta('b', 3)">B) Porque servem apenas como fonte de alimento.</button>
+        <button type="button" onclick="verificarResposta('c', 3)">C) Porque oferecem abrigo e condições de vida para diversas espécies.</button>
+        <button type="button" onclick="verificarResposta('d', 3)">D) Porque diminuem a quantidade de animais nos oceanos.</button>
+
+        <div id="resultado-3"></div>
+    </div>
+
+    <!-- PERGUNTA 4 -->
+    <div class="pergunta">
+        <h4>4. Qual é uma das principais consequências da pesca excessiva?</h4>
+
+        <button type="button" onclick="verificarResposta('a', 4)">A) O aumento da diversidade de espécies marinhas.</button>
+        <button type="button" onclick="verificarResposta('b', 4)">B) A redução da quantidade de peixes e o desequilíbrio dos ecossistemas.</button>
+        <button type="button" onclick="verificarResposta('c', 4)">C) A recuperação mais rápida dos oceanos.</button>
+        <button type="button" onclick="verificarResposta('d', 4)">D) A diminuição da poluição marinha.</button>
+
+        <div id="resultado-4"></div>
+    </div>
+
+    <!-- PERGUNTA 5 -->
+    <div class="pergunta">
+        <h4>5. O que podemos fazer para contribuir com a preservação dos oceanos?</h4>
+
+        <button type="button" onclick="verificarResposta('a', 5)">A) Descartar lixo em rios e praias.</button>
+        <button type="button" onclick="verificarResposta('b', 5)">B) Utilizar mais produtos descartáveis.</button>
+        <button type="button" onclick="verificarResposta('c', 5)">C) Reduzir o consumo de plástico e incentivar atitudes sustentáveis.</button>
+        <button type="button" onclick="verificarResposta('d', 5)">D) Retirar animais marinhos de seus habitats.</button>
+
+        <div id="resultado-5"></div>
+    </div>
+
+</div>
 
         </section>
 
@@ -1004,6 +1042,10 @@
                 Inspirado nos objetivos da ONU para construir um mundo melhor, onde a natureza e todos os seres vivos sejam respeitados.
             </span>
         </p>
+
+        <ul class="redes">
+            <a href="https://github.com/anafurlani"><img src="imagens/github.png" alt="Ir para o github"></a>
+        </ul>
 
     </footer>
 
