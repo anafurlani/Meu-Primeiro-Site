@@ -1,8 +1,5 @@
 
-/* ==========================================================
-   OCEANO 14 | VIDA NA ÁGUA
-   Folha de estilos revisada e responsiva
-   ========================================================== */
+/*OCEANO 14 | VIDA NA ÁGUA*/
 
 :root {
     --fundo: #061b2c;
@@ -720,11 +717,9 @@ footer p {
     }
 }
 
-/* ==========================================================
-   OCEANO 14 | RECURSOS DOS MODOS DE LEITURA
-   ========================================================== */
+/*OCEANO 14 | RECURSOS DOS MODOS DE LEITURA*/
 
-/* Garante que a versão escondida não apareça */
+/* versão escondida não aparece */
 [data-modo][hidden] {
     display: none !important;
 }
@@ -761,10 +756,7 @@ footer p {
 
 
 
-/* ==========================================================
-   OCEANO 14 | MODO INFANTIL
-   Identidade visual alegre, colorida e educativa
-   ========================================================== */
+/*OCEANO 14 | MODO INFANTIL*/
 
 /* PALETA PRINCIPAL */
 body.modo-infantil {
@@ -779,12 +771,9 @@ body.modo-infantil {
 
     --amarelo: #FFC45C;
     --coral: #FF927E;
-    --turquesa: #42D6C5;
+    --turquesa: #42d6bd;
     --azul-claro: #55C8E8;
-
     --raio: 20px;
-
-    /* IMAGEM ORIGINAL DO INÍCIO: MANTIDA */
     --imagem-inicio-infantil: url("./imagens/tartarugainfantil.png");
 }
 
@@ -802,7 +791,7 @@ body.modo-infantil p {
 
 body.modo-infantil h2 {
     color: var(--turquesa);
-    text-shadow: 0 2px 12px rgba(66, 214, 197, 0.15);
+    text-shadow: 0 2px 12px rgba(47, 187, 171, 0.274);
 }
 
 body.modo-infantil h3 {
@@ -832,8 +821,7 @@ body.modo-infantil nav a:hover {
     color: var(--amarelo);
 }
 
-/* INÍCIO - HERO
-   Mantém a imagem e as configurações de exibição existentes. */
+/* INÍCIO - HERO*/
 body.modo-infantil #inicio {
     min-height: 0;
     height: auto;
@@ -1250,7 +1238,7 @@ body.modo-infantil input:focus-visible {
         padding: 26px 6%;
     }
 }
-/* INÍCIO INFANTIL - TEXTO NA LATERAL ESQUERDA */
+
 body.modo-infantil #inicio {
     display: flex;
     flex-direction: column;
@@ -1279,7 +1267,7 @@ body.modo-infantil #inicio button {
     align-self: flex-start;
 }
 
-/* CELULAR: mantém o texto centralizado para facilitar a leitura */
+/* CELULAR*/
 @media (max-width: 700px) {
     body.modo-infantil #inicio {
         align-items: center;
@@ -1368,7 +1356,7 @@ body.modo-infantil button:active {
     transform: translateY(0);
 }
 
-/* CORREÇÃO DO ALINHAMENTO DAS IMAGENS - SOMENTE MODO INFANTIL */
+/* CORREÇÃO DO ALINHAMENTO DAS IMAGENS MODO INFANTIL */
 body.modo-infantil #ameacas .ameacas-container article {
     display: block !important;
 }
@@ -1393,9 +1381,7 @@ body.modo-infantil #ameacas .ameacas-container article > p {
     height: 50px;
     width: 50px;
 }
-/* ==========================================================
-   OCEANO 14 | MODO CLARO
-   ========================================================== */
+/*OCEANO 14 | MODO CLARO*/
 
 body.modo-claro {
     --fundo: #eaf5f7;
@@ -1482,9 +1468,7 @@ body.modo-claro footer p {
     font-size: 19px;
 }
 
-/* ==========================================================
-   MODO CLARO + INFANTIL | CORES DOS CARTÕES
-   ========================================================== */
+/*MODO CLARO + INFANTIL | CORES DOS CARTÕES*/
 
 /* Primeiro grupo: azul claro */
 body.modo-infantil.modo-claro .metas-container article:nth-child(4n+1),
@@ -1504,22 +1488,22 @@ body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+2) {
     border-color: #68B99B;
 }
 
-/* Terceiro grupo: azul */
+/* Terceiro grupo: rosa */
 body.modo-infantil.modo-claro .metas-container article:nth-child(4n+3),
 body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+3),
 body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+3),
 body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+3) {
-    background: linear-gradient(145deg, #E1EDFA, #CCDEF2);
-    border-color: #83AEDD;
+    background: linear-gradient(145deg, #fae1f4, #f2cced);
+    border-color: #dd83d9;
 }
 
-/* Quarto grupo: verde-água */
+/* Quarto grupo: roxo*/
 body.modo-infantil.modo-claro .metas-container article:nth-child(4n+4),
 body.modo-infantil.modo-claro .ameacas-container article:nth-child(4n+4),
 body.modo-infantil.modo-claro .conservacao-container article:nth-child(4n+4),
 body.modo-infantil.modo-claro .brasil-container article:nth-child(4n+4) {
-    background: linear-gradient(145deg, #D9F3EF, #BFE8E0);
-    border-color: #65BDB0;
+    background: linear-gradient(145deg, #f3d9f2, #e8bfe3);
+    border-color: #bd65a3;
 }
 
 /* TÍTULOS DOS CARTÕES */
@@ -1559,7 +1543,6 @@ body.modo-infantil.modo-claro .brasil-container article {
 #conclusao.pagina.ativa {
     display: flex !important;
 }
-/* TESTE PARA RECUPERAR O CONTEÚDO */
 
 main {
     display: block !important;
@@ -1581,7 +1564,6 @@ main > section#conclusao.pagina {
     justify-content: center;
     text-align: center;
 }
-/* RESTAURAR CENTRALIZAÇÃO DO INÍCIO */
 
 #inicio {
     align-items: center;

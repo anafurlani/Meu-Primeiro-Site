@@ -1,12 +1,4 @@
-
-// ==================================================
-// OCEANO 14 | JAVASCRIPT
-// ==================================================
-
-
-// ==================================================
-// 1. NAVEGAÇÃO COM ROLAGEM SUAVE
-// ==================================================
+//1. NAVEGAÇÃO COM ROLAGEM SUAVE
 
 function mostrarPagina(id) {
 
@@ -24,9 +16,7 @@ function mostrarPagina(id) {
 }
 
 
-// ==================================================
-// 2. ALTERNAR ENTRE MODO PADRÃO E MODO INFANTIL
-// ==================================================
+//2. ALTERNAR ENTRE MODO PADRÃO E MODO INFANTIL
 
 document.addEventListener("DOMContentLoaded", function() {
 
@@ -64,9 +54,7 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
 
-    // ==================================================
     // 3. ALTERNAR ENTRE MODO CLARO E MODO ESCURO
-    // ==================================================
 
     const btnTema = document.getElementById("btnTema");
 
@@ -97,9 +85,7 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 
-// ==================================================
-// 4. GERAR PLANO DE AÇÃO
-// ==================================================
+//4. GERAR PLANO DE AÇÃO
 
 
 
@@ -190,14 +176,8 @@ function gerarPlano() {
 
 
 
-// ==================================================
 // 5. QUIZ OCEANO 14
-// ==================================================
 
-
-// ==================================================
-// QUIZ OCEANO 14
-// ==================================================
 
 function verificarResposta(resposta, pergunta) {
 
