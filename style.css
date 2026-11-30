@@ -1,6 +1,4 @@
-/* ==========================================================
-   OCEANO 14 | VIDA NA ÁGUA
-   ========================================================== */
+/*OCEANO 14 | VIDA NA ÁGUA*/
 
 
 /* VARIÁVEIS E CONFIGURAÇÕES GERAIS */
@@ -1085,6 +1083,9 @@ body.modo-infantil #conclusao h2 {
 body.modo-infantil #conclusao p {
     color: #F2F7F5;
 }
+body.modo-infantil.modo-claro #conclusao p {
+    color: #294F5B;
+}
 
 body.modo-infantil footer {
     background: #06465A;
@@ -1234,6 +1235,9 @@ body.modo-claro #sobre .fontes {
 
 body.modo-claro #conclusao {
     background: linear-gradient(145deg, #d2e9ed, #ffffff);
+}
+body.modo-claro:not(.modo-infantil) #conclusao p {
+    color: #244653 !important;
 }
 
 body.modo-claro footer {
