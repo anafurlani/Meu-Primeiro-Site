@@ -1208,6 +1208,9 @@ body.modo-claro header {
 body.modo-claro nav a {
     color: var(--texto);
 }
+body.modo-claro:not(.modo-infantil) #inicio h1 {
+    color: #38b9b2;
+}
 
 body.modo-claro .metas-container article,
 body.modo-claro .ameacas-container article,
