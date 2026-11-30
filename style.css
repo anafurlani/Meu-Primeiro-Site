@@ -1376,10 +1376,15 @@ body.modo-infantil.modo-claro .brasil-container article {
         scroll-padding-top: 145px;
     }
     body:not(.modo-infantil) #inicio .logo-ods {
+    position: relative;
     width: 100px;
-    left: 50%;
-    top: 12%;
-    transform: translate(-50%, -50%);
+    height: auto;
+    left: auto;
+    top: auto;
+    transform: none;
+    margin: 0 auto 18px;
+    z-index: 2;
+    object-fit: contain;
 }
 
     nav {
