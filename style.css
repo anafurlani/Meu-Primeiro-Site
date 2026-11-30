@@ -1499,101 +1499,69 @@ body.modo-infantil.modo-claro .brasil-container article {
         font-size: 13px;
     }
 
-    /* MODO INFANTIL NO CELULAR */
+       /* MODO INFANTIL NO CELULAR */
 
     body.modo-infantil p {
         font-size: 15px;
     }
 
     body.modo-infantil #inicio {
-        min-height: calc(100vh - 145px);
-        padding: 75px 12%;
+        min-height: 650px;
+        height: auto;
+        padding: 55px 8% 45px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
         background-position: 65% center;
+        gap: 0;
     }
 
     body.modo-infantil #inicio::before {
-        inset: 4% 4%;
+        inset: 3% 4%;
         border-radius: 16px;
     }
 
     body.modo-infantil #inicio .logo-ods {
-        width: 110px;
-        left: 8%;
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        display: block;
+        width: 100px;
+        height: auto;
+        margin: 0 auto 15px;
     }
 
     body.modo-infantil #inicio h1 {
-        font-size: 16px;
+        width: 100%;
+        font-size: 22px;
+        margin: 0 auto 12px;
+        text-align: center;
     }
 
     body.modo-infantil #inicio h2 {
-        font-size: 21px;
+        width: 100%;
+        font-size: 19px;
+        margin: 8px auto 12px;
+        text-align: center;
     }
 
-        body.modo-infantil #inicio p {
-        font-size: 13px;
-        transform: none;
-        margin-top: 15px;
+    body.modo-infantil #inicio p {
         position: relative;
-        z-index: 2;
+        width: 100%;
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: center;
+        margin: 10px auto 15px;
+        padding: 0;
+        transform: none;
+        color: #FFFFFF;
     }
 
     body.modo-infantil #inicio button {
         width: min(100%, 320px);
-        margin: 7px 0;
-    }
-
-    .video-tamara video,
-    .video-tuti video {
-        max-height: 280px;
-    }
-}
-
-
-/* RESPONSIVIDADE - TELAS PEQUENAS */
-
-@media (max-width: 420px) {
-    nav ul {
-        gap: 3px 10px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    .plano-acao label {
-        align-items: flex-start;
-        padding: 12px;
-        font-size: 14px;
-    }
-
-    .ameacas-container article img,
-    .conservacao-container article img,
-    .brasil-container article img {
-        height: 190px;
-    }
-
-    button {
-        width: 100%;
-    }
-
-    body.modo-infantil #inicio {
-        padding: 26px 6%;
-    }
-}
-
-
-/* ACESSIBILIDADE - MENOS ANIMAÇÕES */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
+        margin: 7px auto;
     }
 }
