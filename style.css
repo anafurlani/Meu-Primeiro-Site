@@ -331,6 +331,8 @@ input:focus-visible {
 }
 
 #sobre-texto p {
+    border-left: 5px solid var(--destaque);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     padding: 17px 20px;
     margin-bottom: 14px;
     border: 1px solid var(--borda);
@@ -339,7 +341,11 @@ input:focus-visible {
     color: var(--texto-suave);
     font-size: 15px;
 }
-
+#sobre-texto p:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(56, 214, 208, 0.16);
+    border-left: 5px solid var(--destaque);
+}
 #sobre-texto h3 {
     margin: 26px 0 15px;
     font-size: 22px;
@@ -799,6 +805,8 @@ body.modo-infantil button:active {
 body.modo-infantil #inicio {
     position: relative;
     isolation: isolate;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     min-height: calc(100vh - 76px);
     padding: 100px 10%;
     display: flex;
@@ -883,7 +891,7 @@ body.modo-infantil #inicio button {
 body.modo-infantil #sobre-texto p {
     background: linear-gradient(135deg, #155D73, #10465A);
     border: 1px solid #42AFAF;
-    border-left: 4px solid var(--turquesa);
+    border-left: 5px solid var(--amarelo);
     border-radius: 14px;
     color: #FFFFFF;
 }
@@ -1487,7 +1495,7 @@ body.modo-infantil.modo-claro .brasil-container article {
     }
 
     body.modo-infantil #inicio {
-        min-height: 650px;
+        min-height: calc(100vh - 145px);
         padding: 75px 12%;
         background-position: 65% center;
     }
